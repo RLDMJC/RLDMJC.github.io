@@ -249,5 +249,11 @@
     "reason": "Federated CNN phishing detection on mobile platforms; human behavior is background motivation, with no behavioral study, cognitive task, or evaluated method for human learning or reasoning.",
     "reviewer": "codex",
     "reviewed_at": "2026-11-24"
+  },
+  "biorxiv:10.64898/2026.11.30.770338": {
+    "action": "exclude",
+    "reason": "Reward learning appears only as background motivation for striatal development. The study tests TCF4 transcriptional regulation, progenitor maintenance and MSN specification, without a learning behavior experiment, computational learning mechanism, cognitive model or concrete AI-human contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-01"
   }
 }
