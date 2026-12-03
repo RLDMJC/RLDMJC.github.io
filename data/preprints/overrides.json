@@ -255,5 +255,26 @@
     "reason": "Reward learning appears only as background motivation for striatal development. The study tests TCF4 transcriptional regulation, progenitor maintenance and MSN specification, without a learning behavior experiment, computational learning mechanism, cognitive model or concrete AI-human contribution.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-01"
+  },
+  "arxiv:2612.03477": {
+    "action": "exclude",
+    "reason": "Memory implantation is used as an inspiration for inter-app GUI testing; evaluation measures GUI coverage, exact-match execution and crash detection, without a cognitive/psychological task, human learning study or specific human-learning implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-03"
+  },
+  "arxiv:2612.03541": {
+    "action": "exclude",
+    "reason": "Schema Theory is an inspiration for a generic conversational fact-storage/retrieval system. Evaluation uses LoCoMo and LongMemEval answer performance, without testing a cognitive schema hypothesis, biological learning behavior or specific human-learning implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-03"
+  },
+  "arxiv:2611.33327": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Official arXiv v2 still presents a concrete message-level measure of four-direction mental-state attribution and compares simulated user characteristics, AI social styles and memory. This directly meets AI-cognition task/measurement scope despite revised abstract no longer triggering the existing AI keyword rule. Latest metadata and nonwithdrawal verified against arXiv on December 3.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-03"
   }
 }
