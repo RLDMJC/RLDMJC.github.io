@@ -276,5 +276,36 @@
     "reason": "Official arXiv v2 still presents a concrete message-level measure of four-direction mental-state attribution and compares simulated user characteristics, AI social styles and memory. This directly meets AI-cognition task/measurement scope despite revised abstract no longer triggering the existing AI keyword rule. Latest metadata and nonwithdrawal verified against arXiv on December 3.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-03"
+  },
+  "arxiv:2612.05050": {
+    "action": "exclude",
+    "reason": "Historical railway/ferry timetable transcription and GTFS dataset. Human-AI collaboration is the production workflow, not a study of cognition, human learning, teaching, behavior or a specific AI-to-human implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-04"
+  },
+  "biorxiv:10.64898/2026.12.02.770805": {
+    "action": "exclude",
+    "reason": "Teacher-student learning here is model-to-model distillation for cell-image segmentation and inference speed, not human/animal learning or a cognitive/psychological contribution. No concrete AI-to-human learning implication is tested.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-04"
+  },
+  "arxiv:2609.07598": {
+    "action": "include",
+    "categories": [
+      "ai-cognition",
+      "ai-implications"
+    ],
+    "reason": "Official arXiv v2 retains a concrete taxonomy of LLM cognitive/social behavior and human interaction, including changes in human thinking and relationships; fits AI-cognition and AI-implications despite revised abstract no longer triggering keywords. Latest metadata and nonwithdrawal verified against official arXiv on December 4, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-04"
+  },
+  "arxiv:2609.22248": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Official arXiv v2 reports 63 human users of a Human-AI review system and measures trust in unchecked synthesis and oversight; directly meets concrete human-AI interaction scope despite abstract rephrasing. Latest metadata and nonwithdrawal verified against official arXiv on December 4, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-04"
   }
 }
