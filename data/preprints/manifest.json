@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T14:28:41Z",
+  "generated_at": "2026-12-05T14:08:54Z",
   "window": {
-    "start": "2025-12-04",
-    "end": "2026-12-04"
+    "start": "2025-12-05",
+    "end": "2026-12-05"
   },
   "coverage": [
     {
       "source": "arxiv",
       "status": "complete",
       "window": {
-        "start": "2025-12-04",
-        "end": "2026-12-04"
+        "start": "2025-12-05",
+        "end": "2026-12-05"
       },
-      "checked_at": "2026-12-04T14:27:54Z",
-      "fetched": 53254,
+      "checked_at": "2026-12-05T14:08:07Z",
+      "fetched": 53261,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
       "scope": "Completed dated batches for the requested year; source query/category limits still apply.",
       "missing_windows": [],
@@ -101,75 +101,6 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-09-29_2026-10-29\\arxiv.json"
-        },
-        {
-          "source": "arxiv",
-          "status": "complete",
-          "fetched": 3887,
-          "window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "query": "(all:reinforcement OR all:cognitive OR all:psychology OR all:human OR all:animal OR all:brain OR all:mice OR all:rodent OR all:monkey)",
-          "scope": "Broad all-metadata keyword retrieval across all arXiv categories, followed by conservative title/abstract screening; not an exhaustive census of all relevant papers.",
-          "intervals": [
-            {
-              "start": "2026-07-12",
-              "end": "2026-07-16",
-              "total": 618,
-              "fetched": 618,
-              "status": "complete"
-            },
-            {
-              "start": "2026-07-17",
-              "end": "2026-07-21",
-              "total": 518,
-              "fetched": 518,
-              "status": "complete"
-            },
-            {
-              "start": "2026-07-22",
-              "end": "2026-07-26",
-              "total": 508,
-              "fetched": 508,
-              "status": "complete"
-            },
-            {
-              "start": "2026-07-27",
-              "end": "2026-07-31",
-              "total": 755,
-              "fetched": 755,
-              "status": "complete"
-            },
-            {
-              "start": "2026-08-01",
-              "end": "2026-08-06",
-              "total": 866,
-              "fetched": 866,
-              "status": "complete"
-            },
-            {
-              "start": "2026-08-07",
-              "end": "2026-08-11",
-              "total": 622,
-              "fetched": 622,
-              "status": "complete"
-            }
-          ],
-          "failures": [],
-          "rate_limited": false,
-          "requests": 22,
-          "cache_hits": 0,
-          "checked_at": "2026-10-29T13:02:48Z",
-          "metrics_status": "Per-paper views/downloads not supplied by the public arXiv metadata API.",
-          "preserved_previous_records": 0,
-          "previous_checked_at": "2026-10-13T13:05:04Z",
-          "update_window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "incremental": false,
-          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\arxiv.json"
         },
         {
           "source": "arxiv",
@@ -4743,6 +4674,144 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-08-12_2026-09-11\\arxiv.json"
+        },
+        {
+          "source": "arxiv",
+          "status": "complete",
+          "fetched": 4305,
+          "window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "query": "(all:reinforcement OR all:cognitive OR all:psychology OR all:human OR all:animal OR all:brain OR all:mice OR all:rodent OR all:monkey)",
+          "scope": "Broad all-metadata keyword retrieval across all arXiv categories, followed by conservative title/abstract screening; not an exhaustive census of all relevant papers.",
+          "intervals": [
+            {
+              "start": "2026-11-05",
+              "end": "2026-11-11",
+              "total": 979,
+              "fetched": 979,
+              "status": "complete"
+            },
+            {
+              "start": "2026-11-12",
+              "end": "2026-11-17",
+              "total": 740,
+              "fetched": 740,
+              "status": "complete"
+            },
+            {
+              "start": "2026-11-18",
+              "end": "2026-11-21",
+              "total": 554,
+              "fetched": 554,
+              "status": "complete"
+            },
+            {
+              "start": "2026-11-22",
+              "end": "2026-11-24",
+              "total": 473,
+              "fetched": 473,
+              "status": "complete"
+            },
+            {
+              "start": "2026-11-25",
+              "end": "2026-11-30",
+              "total": 959,
+              "fetched": 959,
+              "status": "complete"
+            },
+            {
+              "start": "2026-12-01",
+              "end": "2026-12-05",
+              "total": 600,
+              "fetched": 600,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "rate_limited": false,
+          "requests": 21,
+          "cache_hits": 0,
+          "checked_at": "2026-12-05T13:59:53Z",
+          "metrics_status": "Per-paper views/downloads not supplied by the public arXiv metadata API.",
+          "preserved_previous_records": 8947,
+          "previous_checked_at": "2026-12-04T14:02:51Z",
+          "update_window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-11-05_2026-12-05\\arxiv.json"
+        },
+        {
+          "source": "arxiv",
+          "status": "complete",
+          "fetched": 3894,
+          "window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "query": "(all:reinforcement OR all:cognitive OR all:psychology OR all:human OR all:animal OR all:brain OR all:mice OR all:rodent OR all:monkey)",
+          "scope": "Broad all-metadata keyword retrieval across all arXiv categories, followed by conservative title/abstract screening; not an exhaustive census of all relevant papers.",
+          "intervals": [
+            {
+              "start": "2026-07-12",
+              "end": "2026-07-16",
+              "total": 619,
+              "fetched": 619,
+              "status": "complete"
+            },
+            {
+              "start": "2026-07-17",
+              "end": "2026-07-21",
+              "total": 523,
+              "fetched": 523,
+              "status": "complete"
+            },
+            {
+              "start": "2026-07-22",
+              "end": "2026-07-26",
+              "total": 510,
+              "fetched": 510,
+              "status": "complete"
+            },
+            {
+              "start": "2026-07-27",
+              "end": "2026-07-31",
+              "total": 756,
+              "fetched": 756,
+              "status": "complete"
+            },
+            {
+              "start": "2026-08-01",
+              "end": "2026-08-06",
+              "total": 865,
+              "fetched": 865,
+              "status": "complete"
+            },
+            {
+              "start": "2026-08-07",
+              "end": "2026-08-11",
+              "total": 621,
+              "fetched": 621,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "rate_limited": false,
+          "requests": 22,
+          "cache_hits": 0,
+          "checked_at": "2026-12-05T14:03:08Z",
+          "metrics_status": "Per-paper views/downloads not supplied by the public arXiv metadata API.",
+          "preserved_previous_records": 0,
+          "previous_checked_at": "2026-10-29T13:02:48Z",
+          "update_window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\arxiv.json"
         }
       ],
       "failures": [],
@@ -4750,20 +4819,20 @@
         "failures": []
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
-      "unique_records": 52703,
-      "retained": 2429,
-      "candidates": 3150,
-      "rejected": 44437,
-      "outside_window": 2687
+      "unique_records": 52710,
+      "retained": 2420,
+      "candidates": 3141,
+      "rejected": 44319,
+      "outside_window": 2830
     },
     {
       "source": "psyarxiv",
       "status": "complete",
       "window": {
-        "start": "2025-12-04",
-        "end": "2026-12-04"
+        "start": "2025-12-05",
+        "end": "2026-12-05"
       },
-      "checked_at": "2026-12-04T14:27:57Z",
+      "checked_at": "2026-12-05T14:08:09Z",
       "fetched": 9102,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
       "scope": "Completed dated batches for the requested year; source query/category limits still apply.",
@@ -4821,60 +4890,6 @@
             "official_usage_definition": "https://help.osf.io/article/376-preprints-home-page"
           },
           "archive": "data\\preprints\\backfill\\2026-09-29_2026-10-29\\psyarxiv.json"
-        },
-        {
-          "source": "psyarxiv",
-          "status": "complete",
-          "complete": true,
-          "start": "2026-07-12",
-          "end": "2026-08-11",
-          "window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "date_basis": "first public version date_published; inclusive UTC calendar dates",
-          "query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2026-07-12&filter%5Bdate_published%5D%5Blt%5D=2026-08-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-          "reported_version_records": 1231,
-          "retrieved_version_records": 1231,
-          "metadata_pages": 13,
-          "unique_first_posts": 691,
-          "old_work_revision_groups_excluded": 474,
-          "withdrawn_groups_excluded": 2,
-          "excluded_ids": [
-            "psyarxiv:cv7jq",
-            "psyarxiv:fp2dy"
-          ],
-          "observed_from": "2026-10-29T13:00:48+00:00",
-          "observed_to": "2026-10-29T13:01:28+00:00",
-          "checked_at": "2026-10-29T13:01:28+00:00",
-          "network_requests": 13,
-          "cache_hits": 0,
-          "authors_pending": 691,
-          "limitations": [
-            "Public accepted metadata only; withdrawn/deleted/private works can be absent.",
-            "Snapshot pages are cached; --refresh is needed to obtain a new source snapshot.",
-            "Classification remains a separate title/abstract screening step.",
-            "Full bibliographic authors and usage metrics are enriched after topic screening; raw candidates can have pending author lists."
-          ],
-          "preserved_previous_records": 0,
-          "previous_checked_at": "2026-10-13T13:04:36+00:00",
-          "update_window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "incremental": false,
-          "metrics_enrichment": {
-            "source": "psyarxiv",
-            "requested": 21,
-            "enriched": 21,
-            "failures": [],
-            "withdrawals": [],
-            "network_requests": 70,
-            "cache_hits": 0,
-            "scope": "all-versions",
-            "official_usage_definition": "https://help.osf.io/article/376-preprints-home-page"
-          },
-          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\psyarxiv.json"
         },
         {
           "source": "psyarxiv",
@@ -8121,6 +8136,111 @@
             "official_usage_definition": "https://help.osf.io/article/376-preprints-home-page"
           },
           "archive": "data\\preprints\\backfill\\2026-11-04_2026-12-04\\psyarxiv.json"
+        },
+        {
+          "source": "psyarxiv",
+          "status": "complete",
+          "complete": true,
+          "start": "2026-11-05",
+          "end": "2026-12-05",
+          "window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "date_basis": "first public version date_published; inclusive UTC calendar dates",
+          "query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2026-11-05&filter%5Bdate_published%5D%5Blt%5D=2026-12-06&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
+          "reported_version_records": 1214,
+          "retrieved_version_records": 1214,
+          "metadata_pages": 13,
+          "unique_first_posts": 655,
+          "old_work_revision_groups_excluded": 485,
+          "withdrawn_groups_excluded": 0,
+          "excluded_ids": [],
+          "observed_from": "2026-12-05T13:58:30+00:00",
+          "observed_to": "2026-12-05T13:59:04+00:00",
+          "checked_at": "2026-12-05T13:59:04+00:00",
+          "network_requests": 13,
+          "cache_hits": 0,
+          "authors_pending": 655,
+          "limitations": [
+            "Public accepted metadata only; withdrawn/deleted/private works can be absent.",
+            "Snapshot pages are cached; --refresh is needed to obtain a new source snapshot.",
+            "Classification remains a separate title/abstract screening step.",
+            "Full bibliographic authors and usage metrics are enriched after topic screening; raw candidates can have pending author lists."
+          ],
+          "preserved_previous_records": 1292,
+          "previous_checked_at": "2026-12-04T14:15:38+00:00",
+          "update_window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "incremental": false,
+          "metrics_enrichment": {
+            "source": "psyarxiv",
+            "requested": 27,
+            "enriched": 27,
+            "failures": [],
+            "withdrawals": [],
+            "network_requests": 83,
+            "cache_hits": 0,
+            "scope": "all-versions",
+            "official_usage_definition": "https://help.osf.io/article/376-preprints-home-page"
+          },
+          "archive": "data\\preprints\\backfill\\2026-11-05_2026-12-05\\psyarxiv.json"
+        },
+        {
+          "source": "psyarxiv",
+          "status": "complete",
+          "complete": true,
+          "start": "2026-07-12",
+          "end": "2026-08-11",
+          "window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "date_basis": "first public version date_published; inclusive UTC calendar dates",
+          "query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2026-07-12&filter%5Bdate_published%5D%5Blt%5D=2026-08-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
+          "reported_version_records": 1231,
+          "retrieved_version_records": 1231,
+          "metadata_pages": 13,
+          "unique_first_posts": 691,
+          "old_work_revision_groups_excluded": 474,
+          "withdrawn_groups_excluded": 2,
+          "excluded_ids": [
+            "psyarxiv:cv7jq",
+            "psyarxiv:fp2dy"
+          ],
+          "observed_from": "2026-12-05T14:01:47+00:00",
+          "observed_to": "2026-12-05T14:02:24+00:00",
+          "checked_at": "2026-12-05T14:02:24+00:00",
+          "network_requests": 13,
+          "cache_hits": 0,
+          "authors_pending": 691,
+          "limitations": [
+            "Public accepted metadata only; withdrawn/deleted/private works can be absent.",
+            "Snapshot pages are cached; --refresh is needed to obtain a new source snapshot.",
+            "Classification remains a separate title/abstract screening step.",
+            "Full bibliographic authors and usage metrics are enriched after topic screening; raw candidates can have pending author lists."
+          ],
+          "preserved_previous_records": 0,
+          "previous_checked_at": "2026-10-29T13:01:28+00:00",
+          "update_window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "incremental": false,
+          "metrics_enrichment": {
+            "source": "psyarxiv",
+            "requested": 21,
+            "enriched": 21,
+            "failures": [],
+            "withdrawals": [],
+            "network_requests": 71,
+            "cache_hits": 0,
+            "scope": "all-versions",
+            "official_usage_definition": "https://help.osf.io/article/376-preprints-home-page"
+          },
+          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\psyarxiv.json"
         }
       ],
       "failures": [],
@@ -8129,20 +8249,20 @@
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
       "unique_records": 9102,
-      "retained": 306,
+      "retained": 305,
       "candidates": 112,
-      "rejected": 8063,
-      "outside_window": 621
+      "rejected": 8011,
+      "outside_window": 674
     },
     {
       "source": "biorxiv",
       "status": "complete",
       "window": {
-        "start": "2025-12-04",
-        "end": "2026-12-04"
+        "start": "2025-12-05",
+        "end": "2026-12-05"
       },
-      "checked_at": "2026-12-04T14:28:01Z",
-      "fetched": 29569,
+      "checked_at": "2026-12-05T14:08:14Z",
+      "fetched": 29884,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
       "scope": "Completed dated batches for the requested year; source query/category limits still apply.",
       "missing_windows": [],
@@ -8201,61 +8321,6 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-09-29_2026-10-29\\biorxiv.json"
-        },
-        {
-          "source": "biorxiv",
-          "status": "complete",
-          "fetched": 1984,
-          "window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "source_categories": [
-            "neuroscience",
-            "animal behavior and cognition",
-            "bioinformatics",
-            "systems biology"
-          ],
-          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
-          "intervals": [
-            {
-              "category": "neuroscience",
-              "fetched": 1205,
-              "total": 1205,
-              "status": "complete"
-            },
-            {
-              "category": "animal behavior and cognition",
-              "fetched": 95,
-              "total": 95,
-              "status": "complete"
-            },
-            {
-              "category": "bioinformatics",
-              "fetched": 562,
-              "total": 562,
-              "status": "complete"
-            },
-            {
-              "category": "systems biology",
-              "fetched": 103,
-              "total": 103,
-              "status": "complete"
-            }
-          ],
-          "failures": [],
-          "requests": 74,
-          "cache_hits": 0,
-          "checked_at": "2026-10-29T13:03:09Z",
-          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
-          "preserved_previous_records": 6,
-          "previous_checked_at": "2026-10-13T13:04:07Z",
-          "update_window": {
-            "start": "2026-07-12",
-            "end": "2026-08-11"
-          },
-          "incremental": false,
-          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\biorxiv.json"
         },
         {
           "source": "biorxiv",
@@ -11666,6 +11731,116 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-11-04_2026-12-04\\biorxiv.json"
+        },
+        {
+          "source": "biorxiv",
+          "status": "complete",
+          "fetched": 2507,
+          "window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "source_categories": [
+            "neuroscience",
+            "animal behavior and cognition",
+            "bioinformatics",
+            "systems biology"
+          ],
+          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
+          "intervals": [
+            {
+              "category": "neuroscience",
+              "fetched": 1351,
+              "total": 1351,
+              "status": "complete"
+            },
+            {
+              "category": "animal behavior and cognition",
+              "fetched": 97,
+              "total": 97,
+              "status": "complete"
+            },
+            {
+              "category": "bioinformatics",
+              "fetched": 931,
+              "total": 931,
+              "status": "complete"
+            },
+            {
+              "category": "systems biology",
+              "fetched": 116,
+              "total": 116,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "requests": 91,
+          "cache_hits": 0,
+          "checked_at": "2026-12-05T13:59:18Z",
+          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
+          "preserved_previous_records": 4219,
+          "previous_checked_at": "2026-12-04T14:14:41Z",
+          "update_window": {
+            "start": "2026-11-05",
+            "end": "2026-12-05"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-11-05_2026-12-05\\biorxiv.json"
+        },
+        {
+          "source": "biorxiv",
+          "status": "complete",
+          "fetched": 1984,
+          "window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "source_categories": [
+            "neuroscience",
+            "animal behavior and cognition",
+            "bioinformatics",
+            "systems biology"
+          ],
+          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
+          "intervals": [
+            {
+              "category": "neuroscience",
+              "fetched": 1205,
+              "total": 1205,
+              "status": "complete"
+            },
+            {
+              "category": "animal behavior and cognition",
+              "fetched": 95,
+              "total": 95,
+              "status": "complete"
+            },
+            {
+              "category": "bioinformatics",
+              "fetched": 562,
+              "total": 562,
+              "status": "complete"
+            },
+            {
+              "category": "systems biology",
+              "fetched": 103,
+              "total": 103,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "requests": 74,
+          "cache_hits": 0,
+          "checked_at": "2026-12-05T14:03:34Z",
+          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
+          "preserved_previous_records": 6,
+          "previous_checked_at": "2026-10-29T13:03:09Z",
+          "update_window": {
+            "start": "2026-07-12",
+            "end": "2026-08-11"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-07-12_2026-08-11\\biorxiv.json"
         }
       ],
       "failures": [],
@@ -11673,11 +11848,11 @@
         "failures": []
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
-      "unique_records": 21674,
+      "unique_records": 21693,
       "retained": 187,
       "candidates": 181,
-      "rejected": 19933,
-      "outside_window": 1373
+      "rejected": 19904,
+      "outside_window": 1421
     }
   ],
   "categories": [
@@ -11699,10 +11874,10 @@
     "method": "Conservative, reproducible title/abstract triage with optional persistent editorial overrides.",
     "human_reviewed": false,
     "audit_counts": {
-      "rejected": 72433,
-      "candidate": 3443,
-      "retained": 2922,
-      "outside-window": 4681
+      "rejected": 72234,
+      "retained": 2912,
+      "candidate": 3434,
+      "outside-window": 4925
     },
     "limitations": "Automatic selection can miss relevant studies and include keyword matches; scientific novelty, validity, and speaker suitability require reading the paper."
   },
@@ -11710,8 +11885,8 @@
     "requested_default": "exponential-adjusted-views",
     "default": "exponential-adjusted-views",
     "fallback": "newest",
-    "measured_papers": 306,
-    "missing_metrics": 2608,
+    "measured_papers": 305,
+    "missing_metrics": 2599,
     "model": "exponential-saturation",
     "exposure_tau_days": 7.0,
     "minimum_age_days": 1,

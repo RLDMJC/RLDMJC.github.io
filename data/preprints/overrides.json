@@ -307,5 +307,20 @@
     "reason": "Official arXiv v2 reports 63 human users of a Human-AI review system and measures trust in unchecked synthesis and oversight; directly meets concrete human-AI interaction scope despite abstract rephrasing. Latest metadata and nonwithdrawal verified against official arXiv on December 4, 2026.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-04"
+  },
+  "arxiv:2608.02372": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Official v2 still tests trust calibration under noisy AI tool advice, including 13 human instructors/TAs and educational decision support. Substantive human-AI implication despite revised wording missing current keywords. Latest metadata/nonwithdrawal and full ordered authors verified on official arXiv December 5.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-05"
+  },
+  "arxiv:2608.08077": {
+    "action": "exclude",
+    "reason": "Official v2 removes the previous explicit human-cognitive/psychological framing. Current title/abstract assess embodied robotic exploration, mapping and gathering-place safety under environmental stress through machine stage metrics; no substantive human/animal learning, cognitive/psychological comparison, or specific AI-to-human learning implication. Reassessed against latest official abstract December 5, not a withdrawal or source failure.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-05"
   }
 }
