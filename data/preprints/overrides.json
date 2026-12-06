@@ -322,5 +322,44 @@
     "reason": "Official v2 removes the previous explicit human-cognitive/psychological framing. Current title/abstract assess embodied robotic exploration, mapping and gathering-place safety under environmental stress through machine stage metrics; no substantive human/animal learning, cognitive/psychological comparison, or specific AI-to-human learning implication. Reassessed against latest official abstract December 5, not a withdrawal or source failure.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-05"
+  },
+  "arxiv:2607.09628": {
+    "action": "include",
+    "reason": "Official v2 reports a counterbalanced study with 20 graduate students comparing Socratic prompts with direct candidate formulations for mathematical problem posing. Clear human-AI reasoning/scaffolding experiment; revised wording misses keywords. Reviewed against latest metadata December 6, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-06",
+    "categories": [
+      "ai-implications"
+    ]
+  },
+  "arxiv:2607.07779": {
+    "action": "include",
+    "reason": "Official v4 surveys LLM support for researcher question selection, definition/conjecture development and formal-proof plus expert judgment, including collaborative research platforms. Specific human-AI research/reasoning implications remain despite changed wording and double-hyphen human--AI. Reviewed against latest metadata December 6, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-06",
+    "categories": [
+      "ai-implications"
+    ]
+  },
+  "arxiv:2607.05552": {
+    "action": "include",
+    "reason": "Official v2 introduces a crossed psychometric battery separating latent stance from answer order, wording and verdict effects across moral dilemmas. Direct cognitive/psychological measurement contribution. Retrieved latest metadata by exact ID because broad historical keyword query no longer returns it. Reviewed against latest metadata December 6, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-06",
+    "categories": [
+      "ai-cognition"
+    ]
+  },
+  "arxiv:2607.08153": {
+    "action": "exclude",
+    "reason": "Composite sustainable-wellbeing indicator methodology and fictitious country rankings. Psychology/neuroscience/machine learning appear as a list of source disciplines, without AI-cognition research or human/animal learning or a specific AI-to-human learning contribution. Reviewed against latest metadata December 6, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-06"
+  },
+  "arxiv:2607.04412": {
+    "action": "exclude",
+    "reason": "Tutor and examiner denote LLM training roles for non-verifiable instruction-following policy optimization. Evaluation concerns machine instruction benchmarks, with no human learning/teaching experiment, cognitive mechanism or specific human-learning implication. Reviewed against latest metadata December 6, 2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-06"
   }
 }
