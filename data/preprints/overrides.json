@@ -361,5 +361,65 @@
     "reason": "Tutor and examiner denote LLM training roles for non-verifiable instruction-following policy optimization. Evaluation concerns machine instruction benchmarks, with no human learning/teaching experiment, cognitive mechanism or specific human-learning implication. Reviewed against latest metadata December 6, 2026.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-06"
+  },
+  "arxiv:2612.06375": {
+    "action": "exclude",
+    "reason": "Hippocampus-neocortex memory motivates generic LLM retrieval architecture. Evaluation is LongMemEval/multihop QA without a cognitive hypothesis, human/animal learning task, or specific human-learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2612.07124": {
+    "action": "exclude",
+    "reason": "Selective attention and working memory motivate streaming-video retrieval/routing engineering. Evaluation measures video QA and speed, without investigating human cognition/learning or a specific AI-to-human learning implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2612.07623": {
+    "action": "exclude",
+    "reason": "Synthetic AI-paraphrased hybrid text and persona prompting evaluate AI-text detection, not human cognition/learning or a concrete teaching or behavioral-research contribution. Human-AI collaboration describes text provenance.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2612.06546": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Chess RL post-training and frozen weaker-partner evaluation have a specific explanation/knowledge-transfer implication, but no human/animal learning experiment. Retain under AI with human-learning implications, not biological RL. Full methods/results and uncertainty read December7.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2612.07229": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Novel manual-reading task/measurement taxonomy separates semantic, spatial and temporal dimensions across perception, comparison and reasoning. Retain as an AI-cognition benchmark, without claiming evaluated human learning or human-equivalent mechanisms.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2604.25299": {
+    "action": "exclude",
+    "reason": "Modular human cognition is an inspiration for parameter-sharing diffusion architecture. Current abstract evaluates ImageNet/text-to-image quality and routing trajectories, without testing a cognitive hypothesis, human/animal learning, or a specific AI-to-human learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2605.05921": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Official v2 still reports 11 expert mathematicians using AlphaEvolve across2300+ experiments and characterizes human research-goal refinement and insight extraction. Concrete human-AI interaction/reasoning study despite revised abstract no longer matching keywords. Latest metadata and nonwithdrawal verified on official arXiv December7,2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2605.05851": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Official v2 directly measures hypothesis prediction/evaluation/generation in the number-game cognitive task against humans and Bayesian inference. Concrete cognitive paradigm and measurement contribution despite revised abstract missing current psychological keywords. Latest metadata and nonwithdrawal verified on official arXiv December7,2026.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-07"
   }
 }
