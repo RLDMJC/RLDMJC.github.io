@@ -421,5 +421,17 @@
     "reason": "Official v2 directly measures hypothesis prediction/evaluation/generation in the number-game cognitive task against humans and Bayesian inference. Concrete cognitive paradigm and measurement contribution despite revised abstract missing current psychological keywords. Latest metadata and nonwithdrawal verified on official arXiv December7,2026.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-07"
+  },
+  "arxiv:2612.08611": {
+    "action": "exclude",
+    "reason": "Robot boxing defense optimizes reach-avoid evasion and stance recovery. Human punch throwers and motion-prior baselines do not establish a human/animal learning or cognitive-method contribution. Title/abstract reviewed December8.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-08"
+  },
+  "arxiv:2612.10222": {
+    "action": "exclude",
+    "reason": "Big-data agent evidence contracts, compiler/SQL checks and operational recovery evaluation. Human approvals are workflow controls; no specific cognitive-science, human learning or AI-to-human knowledge-transfer study. Title/abstract reviewed December8.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-08"
   }
 }
