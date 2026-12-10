@@ -433,5 +433,59 @@
     "reason": "Big-data agent evidence contracts, compiler/SQL checks and operational recovery evaluation. Human approvals are workflow controls; no specific cognitive-science, human learning or AI-to-human knowledge-transfer study. Title/abstract reviewed December8.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-08"
+  },
+  "arxiv:2612.13085": {
+    "action": "exclude",
+    "reason": "Web-agent trajectory synthesis on WebArena/Mind2Web. Discovery, trial-and-error and mastery are cognitive inspiration; the abstract tests agent executability/performance without a specific cognitive-science hypothesis, human/animal learning, or AI-to-human learning contribution. Abstract reviewed December10.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
+  },
+  "arxiv:2612.12299": {
+    "action": "exclude",
+    "reason": "General lifecycle survey of foundation-model robustness. Human interaction/accountability are broad deployment topics; the abstract provides no specific human learning, reasoning, adaptation, teaching, or behavioral-research contribution. Abstract reviewed December10.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
+  },
+  "arxiv:2604.02721": {
+    "action": "exclude",
+    "reason": "Agentic RL for competitive-programming performance, including live-contest comparison with humans. The abstract provides no human/animal learning mechanism, behavioral analysis, cognitive-science measurement, or specific AI-to-human learning/knowledge-transfer contribution; elite-human performance alone is insufficient. Revised abstract reviewed December10.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
+  },
+  "arxiv:2612.09196": {
+    "action": "exclude",
+    "reason": "Model-free self-play for Liar’s Poker and elite-human competitive performance. No human/animal learning mechanism, analysis of human belief tracking, or specific AI-to-human learning contribution is established in the abstract. Human-level performance alone does not meet the inclusion scopes. Rechecked December10 after the same performance-only screening issue appeared in a revised programming agent.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
+  },
+  "arxiv:2604.07344": {
+    "action": "include",
+    "reason": "Latest v2 still provides a 77-student process-level human-AI writing dataset, keystroke/paste provenance and replay, directly supporting human learning and behavioral research despite revised abstract dropping classifier keywords. Official metadata/HTML checked December10; process measures do not establish learning gains.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10",
+    "categories": [
+      "ai-implications"
+    ]
+  },
+  "arxiv:2604.03387": {
+    "action": "include",
+    "reason": "Latest official v2 distinguishes causal-content acquisition, general deployment and belief from Bayesian updating, including text-mediated AI learning. Retain as a conceptual cognitive/AI-method contribution. Official abstract and fresh exact-ID API verified December10 after absence from keyword results.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10",
+    "categories": [
+      "ai-cognition"
+    ]
+  },
+  "arxiv:2603.29121": {
+    "action": "exclude",
+    "reason": "Latest abstract models AI quality, costs, labor substitution and provisioning scale. It does not study human learning, reasoning, behavioral mechanisms or interaction-level collaboration; generic economic labor impacts do not meet the three specific library scopes. Revised abstract reviewed December10.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
+  },
+  "arxiv:2603.20422": {
+    "action": "exclude",
+    "reason": "Latest abstract benchmarks video concept registration and retrieval with a model-training baseline. Human streaming cognition is inspiration; no cognitive hypothesis, human/animal learning study or specific AI-to-human knowledge transfer is tested. Revised abstract reviewed December10.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-10"
   }
 }
