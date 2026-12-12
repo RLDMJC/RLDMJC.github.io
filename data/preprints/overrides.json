@@ -496,5 +496,11 @@
     "reason": "Latest v2 compares Transformer and interpretable incremental dependency-parsing models against naturalistic MEG with matched linking hypotheses for disambiguation effort and memory retrieval. This is a direct AI/cognitive-method and model-identifiability contribution despite revised abstract dropping screening keywords. Retain latest v2 title/abstract, not prior temporal-dissociation conclusion. Official metadata checked December11.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-11"
+  },
+  "biorxiv:10.64898/2026.12.09.772709": {
+    "action": "exclude",
+    "reason": "Reward-based learning is background motivation only. The study reanalyzes striatal aging transcriptomes and IRAK3 expression without a learning task, behavioral reward data, RL/computational learning mechanism or AI/cognitive-method contribution. Abstract reviewed December12; anatomical relevance alone does not meet the specific library scopes.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-12"
   }
 }
