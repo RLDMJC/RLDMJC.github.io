@@ -162,9 +162,9 @@
     "categories": [
       "ai-cognition"
     ],
-    "reason": "Latest abstract probes multilingual model conceptual geometry against human-language colexification, phonetic distances, and the Berlin and Kay color hierarchy with confound controls and a released toolkit. This is a cognitive-linguistic representational method; it does not establish human-model mechanistic equivalence. Latest metadata confirmed by official direct-ID lookup after keyword omission.",
+    "reason": "Controlled model-representation probing of cross-language conceptual structure, colexification and Berlin-Kay color hierarchy provides a cognitive modeling method. Retain previously verified exact-ID cache with explicit stale status after query omission and failed429 refresh.",
     "reviewer": "codex",
-    "reviewed_at": "2026-11-04"
+    "reviewed_at": "2026-12-13"
   },
   "arxiv:2611.13388": {
     "action": "exclude",
@@ -502,5 +502,26 @@
     "reason": "Reward-based learning is background motivation only. The study reanalyzes striatal aging transcriptomes and IRAK3 expression without a learning task, behavioral reward data, RL/computational learning mechanism or AI/cognitive-method contribution. Abstract reviewed December12; anatomical relevance alone does not meet the specific library scopes.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-12"
+  },
+  "arxiv:2603.02104": {
+    "action": "exclude",
+    "reason": "Robotic manipulation performance only; human-learning inspiration does not establish a human/animal learning experiment or cognitive research contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-13"
+  },
+  "arxiv:2603.04614": {
+    "action": "exclude",
+    "reason": "Training-free 3D scene graph engineering and performance/ablation study; human understandability alone does not establish a cognitive task or human-learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-13"
+  },
+  "arxiv:2612.16809": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "LLM fleet interface with specific operator situational-awareness and joint human/system evaluation contribution; human implications rather than cognitive-mechanism study.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-13"
   }
 }
