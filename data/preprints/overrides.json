@@ -162,9 +162,9 @@
     "categories": [
       "ai-cognition"
     ],
-    "reason": "Controlled model-representation probing of cross-language conceptual structure, colexification and Berlin-Kay color hierarchy provides a cognitive modeling method. Retain previously verified exact-ID cache with explicit stale status after query omission and failed429 refresh.",
+    "reason": "Controlled probing of multilingual conceptual geometry against colexification and Berlin-Kay color structure provides a cognitive modeling method. Fresh official exact-ID metadata verified on December15 after keyword-query omission; prior failed/stale receipts remain preserved.",
     "reviewer": "codex",
-    "reviewed_at": "2026-12-13"
+    "reviewed_at": "2026-12-15"
   },
   "arxiv:2611.13388": {
     "action": "exclude",
@@ -523,5 +523,47 @@
     "reason": "LLM fleet interface with specific operator situational-awareness and joint human/system evaluation contribution; human implications rather than cognitive-mechanism study.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-13"
+  },
+  "arxiv:2612.20330": {
+    "action": "exclude",
+    "reason": "Video entity grounding with RLVR and human-curated annotations; human-like reference motivation does not establish a human/animal learning or cognitive research contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2612.20711": {
+    "action": "exclude",
+    "reason": "Automated penetration planning engineering benchmark; emulation of human decision making and expert speed/cost comparisons alone do not provide a specific cognitive or human-learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2612.14016": {
+    "action": "exclude",
+    "reason": "Formal proof/program length theorem; speculative AI assistance beyond finite cognition is not an AI-cognitive task, measurement method or demonstrated human-learning implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2602.02369": {
+    "action": "exclude",
+    "reason": "Online agentic memory engineering evaluated on forecasting and deep-research benchmarks; reinforcement/decay in human memory is an analogy, with no human-memory task, cognitive-mechanism validation or specific human-learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2602.08693": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Updated abstract retains an active probabilistic reasoning experiment comparing humans and LLMs, interpretable behavioral-model fitting and internal representation tests. Keyword drift must not drop this explicit cognitive-modeling contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2603.03325": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Latest exact-ID metadata confirms a user-history-conditioned intent-inference task and selective retrieval for human-facing assistance. The new abstract no longer matches the broad keyword query, but retains the specific user-intent modeling contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-15"
   }
 }
