@@ -565,5 +565,26 @@
     "reason": "Latest exact-ID metadata confirms a user-history-conditioned intent-inference task and selective retrieval for human-facing assistance. The new abstract no longer matches the broad keyword query, but retains the specific user-intent modeling contribution.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-15"
+  },
+  "arxiv:2612.25639": {
+    "action": "exclude",
+    "reason": "Space trajectory planning and verification automation; human decision-making is replaced as an engineering objective, without a specific human learning, reasoning, collaboration, or behavioral-research contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-17"
+  },
+  "biorxiv:10.64898/2026.02.19.706880": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Latest v3 trains structurally constrained recurrent networks on 22 cognitive tasks to test macroscale human cortical structure-function organization. A specific computational cognitive/neuroscientific method, retained despite revised wording missing the automatic method trigger.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-17"
+  },
+  "arxiv:2601.05009": {
+    "action": "exclude",
+    "reason": "Latest v2 studies distorted-table question answering and repair finetuning. Human autonomous correction is an analogy; no human behavioral experiment, cognitive model comparison, or specific human-learning/collaboration research contribution is established in the abstract.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-17"
   }
 }
