@@ -586,5 +586,20 @@
     "reason": "Latest v2 studies distorted-table question answering and repair finetuning. Human autonomous correction is an analogy; no human behavioral experiment, cognitive model comparison, or specific human-learning/collaboration research contribution is established in the abstract.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-17"
+  },
+  "arxiv:2612.28309": {
+    "action": "exclude",
+    "reason": "Agent communication architecture and network-configuration efficiency; human-team and social-psychology findings motivate engineering guidelines, without a new cognitive/behavioral method, human evaluation, or specific learning/teaching/collaboration finding.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-20"
+  },
+  "arxiv:2610.29205": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "Latest v3 tests trained connectome-constrained rate networks for Drosophila heading memory and angular-velocity integration, quantifying how reconstruction choices affect computational models of a biological cognitive circuit. A specific modeling/measurement contribution remains despite loss of automatic AI/cognitive keywords.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-20"
   }
 }
