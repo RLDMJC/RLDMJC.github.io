@@ -601,5 +601,17 @@
     "reason": "Latest v3 tests trained connectome-constrained rate networks for Drosophila heading memory and angular-velocity integration, quantifying how reconstruction choices affect computational models of a biological cognitive circuit. A specific modeling/measurement contribution remains despite loss of automatic AI/cognitive keywords.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-20"
+  },
+  "arxiv:2612.29536": {
+    "action": "exclude",
+    "reason": "Robot manipulation performance and human-inspired scene/actor decomposition; no experimental or modeling contribution to human/animal reinforcement learning.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-22"
+  },
+  "arxiv:2612.34804": {
+    "action": "exclude",
+    "reason": "Offline RL serving-cost control for RAG; classroom logs and educational benchmark judges do not establish a human learning, teaching, or cognitive research result.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-22"
   }
 }
