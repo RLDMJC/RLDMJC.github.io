@@ -1,26 +1,30 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T14:08:32Z",
+  "generated_at": "2026-12-23T14:12:04Z",
   "window": {
-    "start": "2025-12-22",
-    "end": "2026-12-22"
+    "start": "2025-12-23",
+    "end": "2026-12-23"
   },
   "coverage": [
     {
       "source": "arxiv",
       "status": "partial",
       "window": {
-        "start": "2025-12-22",
-        "end": "2026-12-22"
+        "start": "2025-12-23",
+        "end": "2026-12-23"
       },
-      "checked_at": "2026-12-22T14:07:15Z",
-      "fetched": 53307,
+      "checked_at": "2026-12-23T14:10:45Z",
+      "fetched": 58202,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
-      "scope": "Monthly archive snapshots; historical expansion in progress. Still missing: 2026-08-12 to 2026-09-11",
+      "scope": "Monthly archive snapshots; historical expansion in progress. Still missing: 2026-08-12 to 2026-09-11; 2026-12-23 to 2026-12-23",
       "missing_windows": [
         {
           "start": "2026-08-12",
           "end": "2026-09-11"
+        },
+        {
+          "start": "2026-12-23",
+          "end": "2026-12-23"
         }
       ],
       "batch_snapshots": [
@@ -5701,6 +5705,52 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-08-12_2026-09-11\\arxiv.json"
+        },
+        {
+          "source": "arxiv",
+          "status": "partial",
+          "fetched": 735,
+          "window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "query": "(all:reinforcement OR all:cognitive OR all:psychology OR all:human OR all:animal OR all:brain OR all:mice OR all:rodent OR all:monkey)",
+          "scope": "Broad all-metadata keyword retrieval across all arXiv categories, followed by conservative title/abstract screening; not an exhaustive census of all relevant papers.",
+          "intervals": [
+            {
+              "start": "2026-11-23",
+              "end": "2026-11-26",
+              "total": 735,
+              "fetched": 735,
+              "status": "complete"
+            }
+          ],
+          "failures": [
+            {
+              "start": "2026-11-27",
+              "end": "2026-11-30",
+              "error": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611270000+TO+202611302359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending: HTTP Error 429: Too Many Requests"
+            },
+            {
+              "start": "2026-12-01",
+              "end": "2026-12-23",
+              "status": "not_attempted",
+              "error": "arXiv requests paused after exhausted HTTP 429 retries; retry this interval next run."
+            }
+          ],
+          "rate_limited": true,
+          "requests": 9,
+          "cache_hits": 0,
+          "checked_at": "2026-12-23T14:07:42Z",
+          "metrics_status": "Per-paper views/downloads not supplied by the public arXiv metadata API.",
+          "preserved_previous_records": 16213,
+          "previous_checked_at": "2026-12-22T13:58:57Z",
+          "update_window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-11-23_2026-12-23\\arxiv.json"
         }
       ],
       "failures": [
@@ -5720,33 +5770,44 @@
           "end": "2026-09-11",
           "status": "not_attempted",
           "error": "arXiv requests paused after exhausted HTTP 429 retries; retry this interval next run."
+        },
+        {
+          "start": "2026-11-27",
+          "end": "2026-11-30",
+          "error": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611270000+TO+202611302359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending: HTTP Error 429: Too Many Requests"
+        },
+        {
+          "start": "2026-12-01",
+          "end": "2026-12-23",
+          "status": "not_attempted",
+          "error": "arXiv requests paused after exhausted HTTP 429 retries; retry this interval next run."
         }
       ],
       "metrics_enrichment": {
         "failures": []
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
-      "unique_records": 52174,
-      "retained": 2396,
-      "candidates": 3155,
-      "rejected": 45623,
-      "outside_window": 1000
+      "unique_records": 52175,
+      "retained": 2388,
+      "candidates": 3150,
+      "rejected": 45525,
+      "outside_window": 1112
     },
     {
       "source": "psyarxiv",
       "status": "partial",
       "window": {
-        "start": "2025-12-22",
-        "end": "2026-12-22"
+        "start": "2025-12-23",
+        "end": "2026-12-23"
       },
-      "checked_at": "2026-12-22T14:07:21Z",
-      "fetched": 8535,
+      "checked_at": "2026-12-23T14:10:51Z",
+      "fetched": 8796,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
-      "scope": "Monthly archive snapshots; historical expansion in progress. Still missing: 2026-12-22 to 2026-12-22",
+      "scope": "Monthly archive snapshots; historical expansion in progress. Still missing: 2026-12-22 to 2026-12-23",
       "missing_windows": [
         {
           "start": "2026-12-22",
-          "end": "2026-12-22"
+          "end": "2026-12-23"
         }
       ],
       "batch_snapshots": [
@@ -9937,11 +9998,38 @@
           "incremental": false,
           "metrics_refresh": "skipped after metadata retrieval failed; prior counter observation dates retained",
           "archive": "data\\preprints\\backfill\\2026-11-22_2026-12-22\\psyarxiv.json"
+        },
+        {
+          "source": "psyarxiv",
+          "status": "failed",
+          "fetched": 0,
+          "failures": [
+            {
+              "error": "RuntimeError: OSF request failed after bounded retries: https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2026-11-23&filter%5Bdate_published%5D%5Blt%5D=2026-12-24&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20: HTTP Error 500: Internal Server Error"
+            }
+          ],
+          "checked_at": "2026-12-23T14:06:52Z",
+          "preserved_previous_records": 1947,
+          "previous_checked_at": "2026-12-22T14:00:33Z",
+          "window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "update_window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "incremental": false,
+          "metrics_refresh": "skipped after metadata retrieval failed; prior counter observation dates retained",
+          "archive": "data\\preprints\\backfill\\2026-11-23_2026-12-23\\psyarxiv.json"
         }
       ],
       "failures": [
         {
           "error": "RuntimeError: OSF request failed after bounded retries: https://api.osf.io/v2/preprints/?fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&fields%5Busers%5D=full_name&filter%5Bdate_published%5D%5Bgte%5D=2026-11-22&filter%5Bdate_published%5D%5Blt%5D=2026-12-23&filter%5Bprovider%5D=psyarxiv&page=3&page%5Bsize%5D=100&sort=-date_created&version=2.20: HTTP Error 500: Internal Server Error"
+        },
+        {
+          "error": "RuntimeError: OSF request failed after bounded retries: https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2026-11-23&filter%5Bdate_published%5D%5Blt%5D=2026-12-24&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20: HTTP Error 500: Internal Server Error"
         }
       ],
       "metrics_enrichment": {
@@ -9949,20 +10037,20 @@
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
       "unique_records": 8258,
-      "retained": 291,
+      "retained": 289,
       "candidates": 107,
-      "rejected": 7634,
-      "outside_window": 226
+      "rejected": 7629,
+      "outside_window": 233
     },
     {
       "source": "biorxiv",
       "status": "complete",
       "window": {
-        "start": "2025-12-22",
-        "end": "2026-12-22"
+        "start": "2025-12-23",
+        "end": "2026-12-23"
       },
-      "checked_at": "2026-12-22T14:07:33Z",
-      "fetched": 33242,
+      "checked_at": "2026-12-23T14:11:03Z",
+      "fetched": 33695,
       "retrieval_scope": "Progressive year backfill using the existing source queries/categories; archived snapshots retain their observation dates.",
       "scope": "Completed dated batches for the requested year; source query/category limits still apply.",
       "missing_windows": [],
@@ -12995,61 +13083,6 @@
         {
           "source": "biorxiv",
           "status": "complete",
-          "fetched": 2061,
-          "window": {
-            "start": "2026-06-12",
-            "end": "2026-07-11"
-          },
-          "source_categories": [
-            "neuroscience",
-            "animal behavior and cognition",
-            "bioinformatics",
-            "systems biology"
-          ],
-          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
-          "intervals": [
-            {
-              "category": "neuroscience",
-              "fetched": 1219,
-              "total": 1219,
-              "status": "complete"
-            },
-            {
-              "category": "animal behavior and cognition",
-              "fetched": 95,
-              "total": 95,
-              "status": "complete"
-            },
-            {
-              "category": "bioinformatics",
-              "fetched": 622,
-              "total": 622,
-              "status": "complete"
-            },
-            {
-              "category": "systems biology",
-              "fetched": 106,
-              "total": 106,
-              "status": "complete"
-            }
-          ],
-          "failures": [],
-          "requests": 77,
-          "cache_hits": 0,
-          "checked_at": "2026-12-06T14:05:36Z",
-          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
-          "preserved_previous_records": 7,
-          "previous_checked_at": "2026-10-30T14:35:33Z",
-          "update_window": {
-            "start": "2026-06-12",
-            "end": "2026-07-11"
-          },
-          "incremental": false,
-          "archive": "data\\preprints\\backfill\\2026-06-12_2026-07-11\\biorxiv.json"
-        },
-        {
-          "source": "biorxiv",
-          "status": "complete",
           "fetched": 2338,
           "window": {
             "start": "2026-11-07",
@@ -14421,6 +14454,116 @@
           },
           "incremental": false,
           "archive": "data\\preprints\\backfill\\2026-11-22_2026-12-22\\biorxiv.json"
+        },
+        {
+          "source": "biorxiv",
+          "status": "complete",
+          "fetched": 2646,
+          "window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "source_categories": [
+            "neuroscience",
+            "animal behavior and cognition",
+            "bioinformatics",
+            "systems biology"
+          ],
+          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
+          "intervals": [
+            {
+              "category": "neuroscience",
+              "fetched": 1410,
+              "total": 1410,
+              "status": "complete"
+            },
+            {
+              "category": "animal behavior and cognition",
+              "fetched": 117,
+              "total": 117,
+              "status": "complete"
+            },
+            {
+              "category": "bioinformatics",
+              "fetched": 982,
+              "total": 982,
+              "status": "complete"
+            },
+            {
+              "category": "systems biology",
+              "fetched": 115,
+              "total": 115,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "requests": 95,
+          "cache_hits": 0,
+          "checked_at": "2026-12-23T14:06:39Z",
+          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
+          "preserved_previous_records": 5372,
+          "previous_checked_at": "2026-12-22T13:58:10Z",
+          "update_window": {
+            "start": "2026-11-23",
+            "end": "2026-12-23"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-11-23_2026-12-23\\biorxiv.json"
+        },
+        {
+          "source": "biorxiv",
+          "status": "complete",
+          "fetched": 2061,
+          "window": {
+            "start": "2026-06-12",
+            "end": "2026-07-11"
+          },
+          "source_categories": [
+            "neuroscience",
+            "animal behavior and cognition",
+            "bioinformatics",
+            "systems biology"
+          ],
+          "scope": "All paginated date-range records in the named subject categories; relevant papers assigned to other categories may be missed.",
+          "intervals": [
+            {
+              "category": "neuroscience",
+              "fetched": 1219,
+              "total": 1219,
+              "status": "complete"
+            },
+            {
+              "category": "animal behavior and cognition",
+              "fetched": 95,
+              "total": 95,
+              "status": "complete"
+            },
+            {
+              "category": "bioinformatics",
+              "fetched": 622,
+              "total": 622,
+              "status": "complete"
+            },
+            {
+              "category": "systems biology",
+              "fetched": 106,
+              "total": 106,
+              "status": "complete"
+            }
+          ],
+          "failures": [],
+          "requests": 77,
+          "cache_hits": 0,
+          "checked_at": "2026-12-23T14:10:06Z",
+          "metrics_status": "bioRxiv /usage supplies platform aggregates, not paper-level views/downloads; no aggregate assigned to a paper.",
+          "preserved_previous_records": 7,
+          "previous_checked_at": "2026-12-06T14:05:36Z",
+          "update_window": {
+            "start": "2026-06-12",
+            "end": "2026-07-11"
+          },
+          "incremental": false,
+          "archive": "data\\preprints\\backfill\\2026-06-12_2026-07-11\\biorxiv.json"
         }
       ],
       "failures": [],
@@ -14428,11 +14571,11 @@
         "failures": []
       },
       "metrics_status": "Version totals retain the actual observation dates; missing counters are unavailable.",
-      "unique_records": 21306,
+      "unique_records": 21348,
       "retained": 188,
-      "candidates": 181,
-      "rejected": 20333,
-      "outside_window": 604
+      "candidates": 182,
+      "rejected": 20267,
+      "outside_window": 711
     }
   ],
   "categories": [
@@ -14476,9 +14619,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1320?category=neuroscience",
-        "fetched_at": "2026-12-22T13:58:06Z",
-        "sha256": "e25cd22e7222a67c5c4682b078c75d3084c4f42633b07baa5b8c4f1e99e77e0d",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1320?category=neuroscience",
+        "fetched_at": "2026-12-23T14:06:33Z",
+        "sha256": "e2fb3336b444cd5f47bb34e4908b25c153c7c9488df626bdb1c8d5390dd88e5e",
         "first_post_verified": true
       },
       "metrics": {
@@ -14531,9 +14674,9 @@
           "id": "biorxiv:10.64898/2026.12.14.773991",
           "doi": "10.64898/2026.12.14.773991",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1320?category=neuroscience",
-            "fetched_at": "2026-12-22T13:58:06Z",
-            "sha256": "e25cd22e7222a67c5c4682b078c75d3084c4f42633b07baa5b8c4f1e99e77e0d",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1320?category=neuroscience",
+            "fetched_at": "2026-12-23T14:06:33Z",
+            "sha256": "e2fb3336b444cd5f47bb34e4908b25c153c7c9488df626bdb1c8d5390dd88e5e",
             "first_post_verified": true
           },
           "metrics": {
@@ -15806,9 +15949,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1260?category=neuroscience",
-        "fetched_at": "2026-12-22T13:58:04Z",
-        "sha256": "0c5d8bc4a6f8f6348a5877fb8ab4a076fe83d29f6038fe59145d7b58418cd45b",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1260?category=neuroscience",
+        "fetched_at": "2026-12-23T14:06:29Z",
+        "sha256": "1b43e265b581a9f701317f6f8f53489215e5bcbd10768f424e0e4bbf64e00e74",
         "first_post_verified": true
       },
       "metrics": {
@@ -15861,9 +16004,9 @@
           "id": "biorxiv:10.64898/2026.12.17.775046",
           "doi": "10.64898/2026.12.17.775046",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1260?category=neuroscience",
-            "fetched_at": "2026-12-22T13:58:04Z",
-            "sha256": "0c5d8bc4a6f8f6348a5877fb8ab4a076fe83d29f6038fe59145d7b58418cd45b",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1260?category=neuroscience",
+            "fetched_at": "2026-12-23T14:06:29Z",
+            "sha256": "1b43e265b581a9f701317f6f8f53489215e5bcbd10768f424e0e4bbf64e00e74",
             "first_post_verified": true
           },
           "metrics": {
@@ -17220,9 +17363,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1140?category=neuroscience",
-        "fetched_at": "2026-12-22T13:58:01Z",
-        "sha256": "074ee303bfdde28adf3acf2e7fdef08fdee4927e6ec3c4047a0efadfde8462a9",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1140?category=neuroscience",
+        "fetched_at": "2026-12-23T14:06:22Z",
+        "sha256": "f4b886d7d10aad257f688f5ba9980532bf3f9b5d44bda6a2087de2262542c307",
         "first_post_verified": true
       },
       "metrics": {
@@ -17275,9 +17418,9 @@
           "id": "biorxiv:10.64898/2026.12.09.772337",
           "doi": "10.64898/2026.12.09.772337",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/1140?category=neuroscience",
-            "fetched_at": "2026-12-22T13:58:01Z",
-            "sha256": "074ee303bfdde28adf3acf2e7fdef08fdee4927e6ec3c4047a0efadfde8462a9",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/1140?category=neuroscience",
+            "fetched_at": "2026-12-23T14:06:22Z",
+            "sha256": "f4b886d7d10aad257f688f5ba9980532bf3f9b5d44bda6a2087de2262542c307",
             "first_post_verified": true
           },
           "metrics": {
@@ -18064,9 +18207,9 @@
         "animal behavior and cognition"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/60?category=animal+behavior+and+cognition",
-        "fetched_at": "2026-12-22T13:57:04Z",
-        "sha256": "09e5a8f905614e035041632a787f98217496d59f54a3ccd01bf5e77e259af0f2",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/60?category=animal+behavior+and+cognition",
+        "fetched_at": "2026-12-23T14:04:24Z",
+        "sha256": "cf7c978c5db6991fafafae31921d4c0ccd913b090f74e854c341bb556ba27223",
         "first_post_verified": true
       },
       "metrics": {
@@ -18118,9 +18261,9 @@
           "id": "biorxiv:10.64898/2026.12.11.773185",
           "doi": "10.64898/2026.12.11.773185",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/60?category=animal+behavior+and+cognition",
-            "fetched_at": "2026-12-22T13:57:04Z",
-            "sha256": "09e5a8f905614e035041632a787f98217496d59f54a3ccd01bf5e77e259af0f2",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/60?category=animal+behavior+and+cognition",
+            "fetched_at": "2026-12-23T14:04:24Z",
+            "sha256": "cf7c978c5db6991fafafae31921d4c0ccd913b090f74e854c341bb556ba27223",
             "first_post_verified": true
           },
           "metrics": {
@@ -18803,9 +18946,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/930?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:49Z",
-        "sha256": "6f5418c685ef3f1073b8fad1187d78007840dcaaac412ae079ca09eb1ea06a2c",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/930?category=neuroscience",
+        "fetched_at": "2026-12-23T14:06:09Z",
+        "sha256": "98c6c8aa536a8e93b998f3ac081edc88b99cb0c97f2fb8dc0abe8d985d9f142e",
         "first_post_verified": true
       },
       "metrics": {
@@ -18858,9 +19001,9 @@
           "id": "biorxiv:10.64898/2026.12.10.772647",
           "doi": "10.64898/2026.12.10.772647",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/930?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:49Z",
-            "sha256": "6f5418c685ef3f1073b8fad1187d78007840dcaaac412ae079ca09eb1ea06a2c",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/930?category=neuroscience",
+            "fetched_at": "2026-12-23T14:06:09Z",
+            "sha256": "98c6c8aa536a8e93b998f3ac081edc88b99cb0c97f2fb8dc0abe8d985d9f142e",
             "first_post_verified": true
           },
           "metrics": {
@@ -18900,9 +19043,9 @@
         "bioinformatics"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/630?category=bioinformatics",
-        "fetched_at": "2026-12-22T13:57:36Z",
-        "sha256": "9754ec39aa806520d0b268d3a7dbbf7c83831110c757291cd39a68819a3be6f4",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/630?category=bioinformatics",
+        "fetched_at": "2026-12-23T14:05:39Z",
+        "sha256": "64575b636f62208ec91e00dae2130613e0754bc95a1324a79797a6384e25efcf",
         "first_post_verified": true
       },
       "metrics": {
@@ -18953,9 +19096,9 @@
           "id": "biorxiv:10.64898/2026.12.05.771581",
           "doi": "10.64898/2026.12.05.771581",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/630?category=bioinformatics",
-            "fetched_at": "2026-12-22T13:57:36Z",
-            "sha256": "9754ec39aa806520d0b268d3a7dbbf7c83831110c757291cd39a68819a3be6f4",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/630?category=bioinformatics",
+            "fetched_at": "2026-12-23T14:05:39Z",
+            "sha256": "64575b636f62208ec91e00dae2130613e0754bc95a1324a79797a6384e25efcf",
             "first_post_verified": true
           },
           "metrics": {
@@ -20304,9 +20447,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/840?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:44Z",
-        "sha256": "37be5db9b1208ff3babde3c1b0acc1ea17e43bc0948ce5bde353ceae1ea62a5a",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/810?category=neuroscience",
+        "fetched_at": "2026-12-23T14:06:00Z",
+        "sha256": "0a14f640fca3733980daa326584f1fd67c3c8576b22d7753095cd299f4050f89",
         "first_post_verified": true
       },
       "metrics": {
@@ -20358,9 +20501,9 @@
           "id": "biorxiv:10.64898/2026.12.08.772451",
           "doi": "10.64898/2026.12.08.772451",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/840?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:44Z",
-            "sha256": "37be5db9b1208ff3babde3c1b0acc1ea17e43bc0948ce5bde353ceae1ea62a5a",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/810?category=neuroscience",
+            "fetched_at": "2026-12-23T14:06:00Z",
+            "sha256": "0a14f640fca3733980daa326584f1fd67c3c8576b22d7753095cd299f4050f89",
             "first_post_verified": true
           },
           "metrics": {
@@ -24354,9 +24497,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/480?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:26Z",
-        "sha256": "873005dd2a877477f9c03d155664362d3fea2944d038d2864bc1128145cce41e",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/480?category=neuroscience",
+        "fetched_at": "2026-12-23T14:05:37Z",
+        "sha256": "e0e89be0f4aa37eb3944b9ae7c51c64bef5924ee723c420531832f8784b3a0f5",
         "first_post_verified": true
       },
       "metrics": {
@@ -24408,9 +24551,9 @@
           "id": "biorxiv:10.64898/2026.11.30.770397",
           "doi": "10.64898/2026.11.30.770397",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/480?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:26Z",
-            "sha256": "873005dd2a877477f9c03d155664362d3fea2944d038d2864bc1128145cce41e",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/480?category=neuroscience",
+            "fetched_at": "2026-12-23T14:05:37Z",
+            "sha256": "e0e89be0f4aa37eb3944b9ae7c51c64bef5924ee723c420531832f8784b3a0f5",
             "first_post_verified": true
           },
           "metrics": {
@@ -24861,9 +25004,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/420?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:22Z",
-        "sha256": "f418f15016edca947d768c160726a4f803fa6bdff17782aa251c4b74ea76d7d6",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/420?category=neuroscience",
+        "fetched_at": "2026-12-23T14:05:34Z",
+        "sha256": "50e1bdf4f4dc327294b289c98ae9e037ab43edc8b87eb5a15855d34e55eb50fd",
         "first_post_verified": true
       },
       "metrics": {
@@ -24915,9 +25058,9 @@
           "id": "biorxiv:10.64898/2026.11.30.770310",
           "doi": "10.64898/2026.11.30.770310",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/420?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:22Z",
-            "sha256": "f418f15016edca947d768c160726a4f803fa6bdff17782aa251c4b74ea76d7d6",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/420?category=neuroscience",
+            "fetched_at": "2026-12-23T14:05:34Z",
+            "sha256": "50e1bdf4f4dc327294b289c98ae9e037ab43edc8b87eb5a15855d34e55eb50fd",
             "first_post_verified": true
           },
           "metrics": {
@@ -25625,9 +25768,9 @@
         "animal behavior and cognition"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=animal+behavior+and+cognition",
-        "fetched_at": "2026-12-22T13:57:01Z",
-        "sha256": "76331ccbbacc76bc3b0607ce78038499bc93e6238b9ba49845df04eab3a2ab27",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=animal+behavior+and+cognition",
+        "fetched_at": "2026-12-23T14:04:23Z",
+        "sha256": "5e861c57b9203bf854b99aff24585016978a9bf091ab6e94e30ca6cd5a74b542",
         "first_post_verified": true
       },
       "metrics": {
@@ -25678,9 +25821,9 @@
           "id": "biorxiv:10.64898/2026.11.27.769617",
           "doi": "10.64898/2026.11.27.769617",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=animal+behavior+and+cognition",
-            "fetched_at": "2026-12-22T13:57:01Z",
-            "sha256": "76331ccbbacc76bc3b0607ce78038499bc93e6238b9ba49845df04eab3a2ab27",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=animal+behavior+and+cognition",
+            "fetched_at": "2026-12-23T14:04:23Z",
+            "sha256": "5e861c57b9203bf854b99aff24585016978a9bf091ab6e94e30ca6cd5a74b542",
             "first_post_verified": true
           },
           "metrics": {
@@ -27791,9 +27934,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/210?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:12Z",
-        "sha256": "6156b200715fa42c052f49e0b253d78db73fd4b3d578fbbd5d1d24e5973945e5",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/210?category=neuroscience",
+        "fetched_at": "2026-12-23T14:05:00Z",
+        "sha256": "859aee18b92fe3dd0ba1cfa9418c30a8964f94eb2f4992fc6c9754dcde482ebe",
         "first_post_verified": true
       },
       "metrics": {
@@ -27847,9 +27990,9 @@
           "id": "biorxiv:10.64898/2026.11.25.769161",
           "doi": "10.64898/2026.11.25.769161",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/210?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:12Z",
-            "sha256": "6156b200715fa42c052f49e0b253d78db73fd4b3d578fbbd5d1d24e5973945e5",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/210?category=neuroscience",
+            "fetched_at": "2026-12-23T14:05:00Z",
+            "sha256": "859aee18b92fe3dd0ba1cfa9418c30a8964f94eb2f4992fc6c9754dcde482ebe",
             "first_post_verified": true
           },
           "metrics": {
@@ -28125,9 +28268,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/210?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:12Z",
-        "sha256": "6156b200715fa42c052f49e0b253d78db73fd4b3d578fbbd5d1d24e5973945e5",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/210?category=neuroscience",
+        "fetched_at": "2026-12-23T14:05:00Z",
+        "sha256": "859aee18b92fe3dd0ba1cfa9418c30a8964f94eb2f4992fc6c9754dcde482ebe",
         "first_post_verified": true
       },
       "metrics": {
@@ -28179,9 +28322,9 @@
           "id": "biorxiv:10.64898/2026.11.20.767874",
           "doi": "10.64898/2026.11.20.767874",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/210?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:12Z",
-            "sha256": "6156b200715fa42c052f49e0b253d78db73fd4b3d578fbbd5d1d24e5973945e5",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/210?category=neuroscience",
+            "fetched_at": "2026-12-23T14:05:00Z",
+            "sha256": "859aee18b92fe3dd0ba1cfa9418c30a8964f94eb2f4992fc6c9754dcde482ebe",
             "first_post_verified": true
           },
           "metrics": {
@@ -28219,9 +28362,9 @@
         "q-bio.NC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28273,9 +28416,9 @@
           "id": "arxiv:2611.35686",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28310,9 +28453,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28365,9 +28508,9 @@
           "id": "arxiv:2611.36627",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28410,9 +28553,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28463,9 +28606,9 @@
           "id": "arxiv:2611.35723",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28502,9 +28645,9 @@
         "cs.IR"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28554,9 +28697,9 @@
           "id": "arxiv:2611.36012",
           "doi": "10.1145/3862322.3872125",
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28590,9 +28733,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28642,9 +28785,9 @@
           "id": "arxiv:2611.35882",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28682,9 +28825,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28738,9 +28881,9 @@
           "id": "arxiv:2611.36007",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28773,9 +28916,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28827,9 +28970,9 @@
           "id": "arxiv:2611.35608",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28864,9 +29007,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -28918,9 +29061,9 @@
           "id": "arxiv:2611.35634",
           "doi": "10.1145/3817122.3872889",
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -28954,9 +29097,9 @@
         "cs.CL"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29007,9 +29150,9 @@
           "id": "arxiv:2611.34042",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29044,9 +29187,9 @@
         "cs.CY"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:56Z",
+        "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
         "first_post_verified": true
       },
       "metrics": {
@@ -29097,9 +29240,9 @@
           "id": "arxiv:2611.34832",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:56Z",
+            "sha256": "1930c2d3466271097adf11f5c1753fe99b75e11aa41be7bb652c6306292b5fca",
             "first_post_verified": true
           },
           "metrics": {
@@ -29136,9 +29279,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29191,9 +29334,9 @@
           "id": "arxiv:2611.34328",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29230,9 +29373,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:18Z",
-        "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29287,9 +29430,9 @@
           "id": "arxiv:2611.34351",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=500&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:18Z",
-            "sha256": "f980fd95a58c3491ea258bbb03e45b36ed25fed983145f694dcbd99af1ea05dd",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29322,9 +29465,9 @@
         "physics.soc-ph"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29376,9 +29519,9 @@
           "id": "arxiv:2611.32748",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29417,9 +29560,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29476,9 +29619,9 @@
           "id": "arxiv:2611.33327",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29512,9 +29655,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29567,9 +29710,9 @@
           "id": "arxiv:2611.33106",
           "doi": "10.1109/gem72276.2026.11747060",
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29603,9 +29746,9 @@
         "animal behavior and cognition"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=animal+behavior+and+cognition",
-        "fetched_at": "2026-12-22T13:57:01Z",
-        "sha256": "76331ccbbacc76bc3b0607ce78038499bc93e6238b9ba49845df04eab3a2ab27",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=animal+behavior+and+cognition",
+        "fetched_at": "2026-12-23T14:04:23Z",
+        "sha256": "5e861c57b9203bf854b99aff24585016978a9bf091ab6e94e30ca6cd5a74b542",
         "first_post_verified": true
       },
       "metrics": {
@@ -29657,9 +29800,9 @@
           "id": "biorxiv:10.64898/2026.11.23.768427",
           "doi": "10.64898/2026.11.23.768427",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=animal+behavior+and+cognition",
-            "fetched_at": "2026-12-22T13:57:01Z",
-            "sha256": "76331ccbbacc76bc3b0607ce78038499bc93e6238b9ba49845df04eab3a2ab27",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=animal+behavior+and+cognition",
+            "fetched_at": "2026-12-23T14:04:23Z",
+            "sha256": "5e861c57b9203bf854b99aff24585016978a9bf091ab6e94e30ca6cd5a74b542",
             "first_post_verified": true
           },
           "metrics": {
@@ -29693,9 +29836,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29747,9 +29890,9 @@
           "id": "arxiv:2611.31851",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29788,9 +29931,9 @@
         "stat.ML"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29846,9 +29989,9 @@
           "id": "arxiv:2611.31914",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29883,9 +30026,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -29937,9 +30080,9 @@
           "id": "arxiv:2611.32869",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -29974,9 +30117,9 @@
         "cs.AI"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -30032,9 +30175,9 @@
           "id": "arxiv:2611.30365",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -30066,9 +30209,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -30120,9 +30263,9 @@
           "id": "arxiv:2611.30674",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -30163,9 +30306,9 @@
         "neuroscience"
       ],
       "provenance": {
-        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=neuroscience",
-        "fetched_at": "2026-12-22T13:57:01Z",
-        "sha256": "e55f08a9e6dabeb3b58d785bfd2e54b17d8af4db86b62d07a9f58d7f5a29fc33",
+        "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=neuroscience",
+        "fetched_at": "2026-12-23T14:04:23Z",
+        "sha256": "2dadfe541581c396dcf74de57893732f225625cba40c28d9fe8d572a1d70bbfd",
         "first_post_verified": true
       },
       "metrics": {
@@ -30217,9 +30360,9 @@
           "id": "biorxiv:10.64898/2026.11.22.768443",
           "doi": "10.64898/2026.11.22.768443",
           "provenance": {
-            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-22/2026-12-22/0?category=neuroscience",
-            "fetched_at": "2026-12-22T13:57:01Z",
-            "sha256": "e55f08a9e6dabeb3b58d785bfd2e54b17d8af4db86b62d07a9f58d7f5a29fc33",
+            "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-11-23/2026-12-23/0?category=neuroscience",
+            "fetched_at": "2026-12-23T14:04:23Z",
+            "sha256": "2dadfe541581c396dcf74de57893732f225625cba40c28d9fe8d572a1d70bbfd",
             "first_post_verified": true
           },
           "metrics": {
@@ -30396,9 +30539,9 @@
         "cs.CV"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -30450,9 +30593,9 @@
           "id": "arxiv:2611.30736",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -30624,9 +30767,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -30680,9 +30823,9 @@
           "id": "arxiv:2611.31559",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -30715,9 +30858,9 @@
         "cs.HC"
       ],
       "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-22T13:57:15Z",
-        "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+        "fetched_at": "2026-12-23T14:04:51Z",
+        "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
         "first_post_verified": true
       },
       "metrics": {
@@ -30767,9 +30910,9 @@
           "id": "arxiv:2611.30552",
           "doi": null,
           "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611220000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-22T13:57:15Z",
-            "sha256": "943f3b73bf61e24b6476e95a1b75a17c9ac929bbc52ede52c1b42737c7b0b1c8",
+            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202611230000+TO+202611262359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
+            "fetched_at": "2026-12-23T14:04:51Z",
+            "sha256": "0af0c2e645c2cd8a3ca162d97d88a2a385df877fb4dcafc60cab846d21ea968b",
             "first_post_verified": true
           },
           "metrics": {
@@ -118735,7 +118878,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1170?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:31Z",
+        "fetched_at": "2026-12-23T14:10:00Z",
         "sha256": "53ef7c3eda69667e7f2c5820d4c4de8678f0cdb5bb0dd7d4d07248ac2662efc6",
         "first_post_verified": true
       },
@@ -118789,7 +118932,7 @@
           "doi": "10.64898/2026.07.09.737546",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1170?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:31Z",
+            "fetched_at": "2026-12-23T14:10:00Z",
             "sha256": "53ef7c3eda69667e7f2c5820d4c4de8678f0cdb5bb0dd7d4d07248ac2662efc6",
             "first_post_verified": true
           },
@@ -119299,8 +119442,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1200?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:33Z",
-        "sha256": "0c1bd1cd88d3ee51439bc51de54f0dc1b2e1135cc4b9971ce820ddce58fcd9b2",
+        "fetched_at": "2026-12-23T14:10:03Z",
+        "sha256": "16ad69c97bcad1254778ce838ed3c148d2f2438287a9f76f91379babdb508f3f",
         "first_post_verified": true
       },
       "metrics": {
@@ -119353,8 +119496,8 @@
           "doi": "10.64898/2026.07.09.737461",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1200?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:33Z",
-            "sha256": "0c1bd1cd88d3ee51439bc51de54f0dc1b2e1135cc4b9971ce820ddce58fcd9b2",
+            "fetched_at": "2026-12-23T14:10:03Z",
+            "sha256": "16ad69c97bcad1254778ce838ed3c148d2f2438287a9f76f91379babdb508f3f",
             "first_post_verified": true
           },
           "metrics": {
@@ -119484,7 +119627,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/90?category=animal+behavior+and+cognition",
-        "fetched_at": "2026-12-06T14:04:47Z",
+        "fetched_at": "2026-12-23T14:08:38Z",
         "sha256": "0c8b320df4ef04908b9e0b5cd29cc3821d29be3f2b7d4921bd1d96efd0dd4406",
         "first_post_verified": true
       },
@@ -119539,7 +119682,7 @@
           "doi": "10.64898/2026.07.07.737013",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/90?category=animal+behavior+and+cognition",
-            "fetched_at": "2026-12-06T14:04:47Z",
+            "fetched_at": "2026-12-23T14:08:38Z",
             "sha256": "0c8b320df4ef04908b9e0b5cd29cc3821d29be3f2b7d4921bd1d96efd0dd4406",
             "first_post_verified": true
           },
@@ -119955,8 +120098,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1140?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:30Z",
-        "sha256": "a253edab3fa5f6ab0e0399afc41f4fb1138ffebabc61c48f6df18552a1284ad6",
+        "fetched_at": "2026-12-23T14:10:00Z",
+        "sha256": "1b82875cf9a3726d8b452a3567feb70e97e87d3f572bcb92145cdc8f0c6b7cf2",
         "first_post_verified": true
       },
       "metrics": {
@@ -120007,8 +120150,8 @@
           "doi": "10.64898/2026.07.06.736748",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1140?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:30Z",
-            "sha256": "a253edab3fa5f6ab0e0399afc41f4fb1138ffebabc61c48f6df18552a1284ad6",
+            "fetched_at": "2026-12-23T14:10:00Z",
+            "sha256": "1b82875cf9a3726d8b452a3567feb70e97e87d3f572bcb92145cdc8f0c6b7cf2",
             "first_post_verified": true
           },
           "metrics": {
@@ -120666,8 +120809,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1140?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:30Z",
-        "sha256": "a253edab3fa5f6ab0e0399afc41f4fb1138ffebabc61c48f6df18552a1284ad6",
+        "fetched_at": "2026-12-23T14:10:00Z",
+        "sha256": "1b82875cf9a3726d8b452a3567feb70e97e87d3f572bcb92145cdc8f0c6b7cf2",
         "first_post_verified": true
       },
       "metrics": {
@@ -120718,8 +120861,8 @@
           "doi": "10.64898/2026.07.06.736819",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/1140?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:30Z",
-            "sha256": "a253edab3fa5f6ab0e0399afc41f4fb1138ffebabc61c48f6df18552a1284ad6",
+            "fetched_at": "2026-12-23T14:10:00Z",
+            "sha256": "1b82875cf9a3726d8b452a3567feb70e97e87d3f572bcb92145cdc8f0c6b7cf2",
             "first_post_verified": true
           },
           "metrics": {
@@ -122529,8 +122672,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/990?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:26Z",
-        "sha256": "a6c19f99b887c243dc08e0f317d206e202a20b58c1380e72f18e0bdec5e94beb",
+        "fetched_at": "2026-12-23T14:09:52Z",
+        "sha256": "4aa741abad919829905e07f06f34b173253d2b8f115f39273c45ac50ad9d18f4",
         "first_post_verified": true
       },
       "metrics": {
@@ -122582,8 +122725,8 @@
           "doi": "10.64898/2026.07.01.735927",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/990?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:26Z",
-            "sha256": "a6c19f99b887c243dc08e0f317d206e202a20b58c1380e72f18e0bdec5e94beb",
+            "fetched_at": "2026-12-23T14:09:52Z",
+            "sha256": "4aa741abad919829905e07f06f34b173253d2b8f115f39273c45ac50ad9d18f4",
             "first_post_verified": true
           },
           "metrics": {
@@ -123513,8 +123656,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/480?category=bioinformatics",
-        "fetched_at": "2026-12-06T14:05:06Z",
-        "sha256": "f444e2ea690e7a97a66628be017c2b8c4920f2005e5da47b7cd60ba7c9cafb62",
+        "fetched_at": "2026-12-23T14:09:06Z",
+        "sha256": "290efcf46b1f6c02099a8c192091502890dd3f3e93691872ba1f3eb6bec4a7f5",
         "first_post_verified": true
       },
       "metrics": {
@@ -123565,8 +123708,8 @@
           "doi": "10.64898/2026.06.22.733733",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/480?category=bioinformatics",
-            "fetched_at": "2026-12-06T14:05:06Z",
-            "sha256": "f444e2ea690e7a97a66628be017c2b8c4920f2005e5da47b7cd60ba7c9cafb62",
+            "fetched_at": "2026-12-23T14:09:06Z",
+            "sha256": "290efcf46b1f6c02099a8c192091502890dd3f3e93691872ba1f3eb6bec4a7f5",
             "first_post_verified": true
           },
           "metrics": {
@@ -126603,8 +126746,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/750?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:19Z",
-        "sha256": "007198ad19056c0315da1809ad3595527a5dcc52cc7cb91261c0ee56740234c4",
+        "fetched_at": "2026-12-23T14:09:31Z",
+        "sha256": "41c3c0822346026b8f7c4f5661274a3cd08612b45bad3a61da4096a9e931b411",
         "first_post_verified": true
       },
       "metrics": {
@@ -126657,8 +126800,8 @@
           "doi": "10.64898/2026.06.26.734911",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/750?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:19Z",
-            "sha256": "007198ad19056c0315da1809ad3595527a5dcc52cc7cb91261c0ee56740234c4",
+            "fetched_at": "2026-12-23T14:09:31Z",
+            "sha256": "41c3c0822346026b8f7c4f5661274a3cd08612b45bad3a61da4096a9e931b411",
             "first_post_verified": true
           },
           "metrics": {
@@ -127117,7 +127260,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/720?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:18Z",
+        "fetched_at": "2026-12-23T14:09:28Z",
         "sha256": "2a8cac48c6d42328df284ab8f376de03227e953035a2661974fcc0228847f1d2",
         "first_post_verified": true
       },
@@ -127172,7 +127315,7 @@
           "doi": "10.64898/2026.06.26.734424",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/720?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:18Z",
+            "fetched_at": "2026-12-23T14:09:28Z",
             "sha256": "2a8cac48c6d42328df284ab8f376de03227e953035a2661974fcc0228847f1d2",
             "first_post_verified": true
           },
@@ -129955,8 +130098,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/630?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:13Z",
-        "sha256": "5136623a7a228be8e09b8515f0b436843271ea4e1a4c813c9c751c6e2bc2c15f",
+        "fetched_at": "2026-12-23T14:09:23Z",
+        "sha256": "8069fa71a789b10c9f9549ebe2b83473a9a8f30e7f48e5a9a4105a67166a25b1",
         "first_post_verified": true
       },
       "metrics": {
@@ -130009,8 +130152,8 @@
           "doi": "10.64898/2026.06.24.733779",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/630?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:13Z",
-            "sha256": "5136623a7a228be8e09b8515f0b436843271ea4e1a4c813c9c751c6e2bc2c15f",
+            "fetched_at": "2026-12-23T14:09:23Z",
+            "sha256": "8069fa71a789b10c9f9549ebe2b83473a9a8f30e7f48e5a9a4105a67166a25b1",
             "first_post_verified": true
           },
           "metrics": {
@@ -130954,8 +131097,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/540?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:07Z",
-        "sha256": "18528c9300955ddb58050bf516201021b6aa6b43a3e5b2363a81ee21e9b67a33",
+        "fetched_at": "2026-12-23T14:09:14Z",
+        "sha256": "a6cef886ba73096188ffd9f21193e5e4e3d34429506cb3016845c5b80ff59a02",
         "first_post_verified": true
       },
       "metrics": {
@@ -131008,8 +131151,8 @@
           "doi": "10.64898/2026.06.24.734256",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/540?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:07Z",
-            "sha256": "18528c9300955ddb58050bf516201021b6aa6b43a3e5b2363a81ee21e9b67a33",
+            "fetched_at": "2026-12-23T14:09:14Z",
+            "sha256": "a6cef886ba73096188ffd9f21193e5e4e3d34429506cb3016845c5b80ff59a02",
             "first_post_verified": true
           },
           "metrics": {
@@ -131505,8 +131648,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/570?category=neuroscience",
-        "fetched_at": "2026-12-06T14:05:09Z",
-        "sha256": "bc127d86df80786f87878f37d8c703a73eadb8fe345e9ca1a32c50c018e391b0",
+        "fetched_at": "2026-12-23T14:09:20Z",
+        "sha256": "d0970d626158c545d9ba509ecca6dd2cb752400f28daae38af2f8a592acb4ec1",
         "first_post_verified": true
       },
       "metrics": {
@@ -131559,8 +131702,8 @@
           "doi": "10.64898/2026.06.23.733991",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/570?category=neuroscience",
-            "fetched_at": "2026-12-06T14:05:09Z",
-            "sha256": "bc127d86df80786f87878f37d8c703a73eadb8fe345e9ca1a32c50c018e391b0",
+            "fetched_at": "2026-12-23T14:09:20Z",
+            "sha256": "d0970d626158c545d9ba509ecca6dd2cb752400f28daae38af2f8a592acb4ec1",
             "first_post_verified": true
           },
           "metrics": {
@@ -135188,8 +135331,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/360?category=neuroscience",
-        "fetched_at": "2026-12-06T14:04:58Z",
-        "sha256": "d74ae5a4209f3bcf6e65485d73cff4a1f1e832f5c689ae179e4ada9292e1d034",
+        "fetched_at": "2026-12-23T14:09:02Z",
+        "sha256": "48c157c8ede2233538733768b35e1765bfb80d14d8ca82625cf1a9f1bd308f7d",
         "first_post_verified": true
       },
       "metrics": {
@@ -135243,8 +135386,8 @@
           "doi": "10.64898/2026.06.17.732983",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/360?category=neuroscience",
-            "fetched_at": "2026-12-06T14:04:58Z",
-            "sha256": "d74ae5a4209f3bcf6e65485d73cff4a1f1e832f5c689ae179e4ada9292e1d034",
+            "fetched_at": "2026-12-23T14:09:02Z",
+            "sha256": "48c157c8ede2233538733768b35e1765bfb80d14d8ca82625cf1a9f1bd308f7d",
             "first_post_verified": true
           },
           "metrics": {
@@ -137029,8 +137172,8 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/0?category=animal+behavior+and+cognition",
-        "fetched_at": "2026-12-06T14:04:39Z",
-        "sha256": "8a510db229fa6924255252a0a06b666ecccdca5b0b86a8fbb134e8475e7e8dfb",
+        "fetched_at": "2026-12-23T14:08:30Z",
+        "sha256": "497b590185e4624227bd360f4caf278a1c1b8c3c65b5bf269516a6782fe0fcfa",
         "first_post_verified": true
       },
       "metrics": {
@@ -137088,8 +137231,8 @@
           "doi": "10.64898/2026.06.15.732293",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/2026-06-12/2026-07-11/0?category=animal+behavior+and+cognition",
-            "fetched_at": "2026-12-06T14:04:39Z",
-            "sha256": "8a510db229fa6924255252a0a06b666ecccdca5b0b86a8fbb134e8475e7e8dfb",
+            "fetched_at": "2026-12-23T14:08:30Z",
+            "sha256": "497b590185e4624227bd360f4caf278a1c1b8c3c65b5bf269516a6782fe0fcfa",
             "first_post_verified": true
           },
           "metrics": {
@@ -155982,7 +156125,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.27.728172/na/json",
-        "fetched_at": "2026-12-22T13:58:08Z",
+        "fetched_at": "2026-12-23T14:06:37Z",
         "sha256": "8ae64e2d0493c58064cb6c85ae329cf236fbe91743366e4155015bd26a04e47e",
         "first_post_verified": true
       },
@@ -156036,7 +156179,7 @@
           "doi": "10.64898/2026.05.27.728172",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.27.728172/na/json",
-            "fetched_at": "2026-12-22T13:58:08Z",
+            "fetched_at": "2026-12-23T14:06:37Z",
             "sha256": "8ae64e2d0493c58064cb6c85ae329cf236fbe91743366e4155015bd26a04e47e",
             "first_post_verified": true
           },
@@ -172113,7 +172256,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.11.724293/na/json",
-        "fetched_at": "2026-12-22T13:58:07Z",
+        "fetched_at": "2026-12-23T14:06:36Z",
         "sha256": "c0cd3a8d2019a5c1e22e4e7cbd9830262e979b7215d80493053071ed027fe7c3",
         "first_post_verified": true
       },
@@ -172168,7 +172311,7 @@
           "doi": "10.64898/2026.05.11.724293",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.05.11.724293/na/json",
-            "fetched_at": "2026-12-22T13:58:07Z",
+            "fetched_at": "2026-12-23T14:06:36Z",
             "sha256": "c0cd3a8d2019a5c1e22e4e7cbd9830262e979b7215d80493053071ed027fe7c3",
             "first_post_verified": true
           },
@@ -192629,7 +192772,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.20.719609/na/json",
-        "fetched_at": "2026-12-22T13:58:08Z",
+        "fetched_at": "2026-12-23T14:06:38Z",
         "sha256": "86b595b3c72668bcb3b4f3a0b834fa8b9b42bde34d914bb1459bdcf871f8ba1a",
         "first_post_verified": true
       },
@@ -192686,7 +192829,7 @@
           "doi": "10.64898/2026.04.20.719609",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.04.20.719609/na/json",
-            "fetched_at": "2026-12-22T13:58:08Z",
+            "fetched_at": "2026-12-23T14:06:38Z",
             "sha256": "86b595b3c72668bcb3b4f3a0b834fa8b9b42bde34d914bb1459bdcf871f8ba1a",
             "first_post_verified": true
           },
@@ -232841,7 +232984,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.12.711349/na/json",
-        "fetched_at": "2026-12-22T13:58:09Z",
+        "fetched_at": "2026-12-23T14:06:38Z",
         "sha256": "b83052a1d55f3071d3a459060e534a2b0604a7e5404a2317f79e07f9cb363dd7",
         "first_post_verified": true
       },
@@ -232895,7 +233038,7 @@
           "doi": "10.64898/2026.03.12.711349",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.03.12.711349/na/json",
-            "fetched_at": "2026-12-22T13:58:09Z",
+            "fetched_at": "2026-12-23T14:06:38Z",
             "sha256": "b83052a1d55f3071d3a459060e534a2b0604a7e5404a2317f79e07f9cb363dd7",
             "first_post_verified": true
           },
@@ -249380,7 +249523,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.19.706880/na/json",
-        "fetched_at": "2026-12-22T13:58:09Z",
+        "fetched_at": "2026-12-23T14:06:38Z",
         "sha256": "0fd4fc32b69ac67ab043d25bd1127cdc9ef9f74619c79ff1087d82f5981f58e2",
         "first_post_verified": true
       },
@@ -249443,7 +249586,7 @@
           "doi": "10.64898/2026.02.19.706880",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.02.19.706880/na/json",
-            "fetched_at": "2026-12-22T13:58:09Z",
+            "fetched_at": "2026-12-23T14:06:38Z",
             "sha256": "0fd4fc32b69ac67ab043d25bd1127cdc9ef9f74619c79ff1087d82f5981f58e2",
             "first_post_verified": true
           },
@@ -295051,7 +295194,7 @@
       ],
       "provenance": {
         "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695951/na/json",
-        "fetched_at": "2026-12-06T14:05:34Z",
+        "fetched_at": "2026-12-23T14:10:04Z",
         "sha256": "39dc7457268d42006197d3efcb8469fc3c25456be3ac1f6e05941fc6e79ea952",
         "first_post_verified": true
       },
@@ -295106,7 +295249,7 @@
           "doi": "10.64898/2025.12.22.695951",
           "provenance": {
             "metadata_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2025.12.22.695951/na/json",
-            "fetched_at": "2026-12-06T14:05:34Z",
+            "fetched_at": "2026-12-23T14:10:04Z",
             "sha256": "39dc7457268d42006197d3efcb8469fc3c25456be3ac1f6e05941fc6e79ea952",
             "first_post_verified": true
           },
@@ -295793,6 +295936,165 @@
       "age_days": null
     },
     {
+      "id": "psyarxiv:965yg",
+      "source": "psyarxiv",
+      "source_id": "965yg_v2",
+      "title": "Psychometric Comparability of LLM–Based Digital Twins",
+      "abstract": "Large language models (LLMs) are used as “digital twins” to replace human respondents, yet their psychometric comparability to humans is uncertain. We propose a construct-validity framework spanning construct representation and the nomological net, benchmarking digital twins against human gold standards across models, tasks and testing how person-specific inputs shape performance. Across studies, digital twins achieved high population-level accuracy and strong within-participant profile correlations, alongside attenuated item-level correlations. In word association tests, LLM-based networks show small-world structure and theory-consistent communities similar to humans, yet diverge lexically and in local structure. In decision-making and contextualized tasks, digital twins under-reproduce heuristic biases, showing normative rationality, compressed variance and limited sensitivity to temporal information. Feature-rich digital twins improve Big Five Personality prediction, but their personality networks show only configural invariance and do not achieve metric invariance. In more applied free-text tasks, feature-rich digital twins better match human narratives, but linguistic differences persist. Together, these results indicate that feature-rich conditioning enhances validity but does not resolve systematic divergences in psychometric comparability. Future work should therefore prioritize delineating the effective boundaries of digital twins, establishing the precise contexts in which they function as reliable proxies for human cognition and behavior.",
+      "authors": [
+        "Yufei Zhang",
+        "Zhihao Ma"
+      ],
+      "published": "2025-12-23",
+      "first_posted_at": "2025-12-23T15:10:09.025009Z",
+      "updated": "2026-06-26",
+      "version": 2,
+      "withdrawn": false,
+      "date_withdrawn": null,
+      "url": "https://osf.io/preprints/psyarxiv/965yg_v2/",
+      "doi": "10.31234/osf.io/965yg_v2",
+      "published_doi": null,
+      "tags": [
+        "Psychometric",
+        "psychometric",
+        "human cognition"
+      ],
+      "metrics": {
+        "views": 327,
+        "downloads": 416,
+        "observed_at": "2026-12-16T16:13:27+00:00",
+        "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
+        "first_posted_at": "2025-12-23T15:10:09.025009Z",
+        "observed_from": "2026-12-16T16:13:24+00:00",
+        "source_urls": [
+          "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
+          "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+        ],
+        "scope": "all-versions",
+        "coverage_complete": true,
+        "versions": 2,
+        "components": [
+          {
+            "source_id": "965yg_v1",
+            "published": "2025-12-23",
+            "published_at": "2025-12-23T15:10:09.025009Z",
+            "views": 265,
+            "downloads": 160,
+            "observed_at": "2026-12-16T16:13:24+00:00",
+            "source_url": "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+          },
+          {
+            "source_id": "965yg_v2",
+            "published": "2026-06-26",
+            "published_at": "2026-06-26T17:20:49.958199Z",
+            "views": 62,
+            "downloads": 256,
+            "observed_at": "2026-12-16T16:13:27+00:00",
+            "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+          }
+        ],
+        "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
+        "preprint_source": "psyarxiv",
+        "first_post_date": "2025-12-23",
+        "age_days": 358.04395804387735,
+        "age_basis": "first-post-timestamp",
+        "age_validation_error": null,
+        "exposure_fraction": 1.0,
+        "exposure_tau_days": 7.0,
+        "views_age_adjusted": 327.0,
+        "downloads_age_adjusted": 416.0
+      },
+      "provenance": {
+        "metadata_url": "https://api.osf.io/v2/preprints/965yg_v2/",
+        "first_post_url": "https://api.osf.io/v2/preprints/965yg_v1/",
+        "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
+        "first_post_verified": true,
+        "first_post_method": "Public v1 date_published retrieved in the inclusive window",
+        "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
+        "latest_metadata_observed_at": "2026-12-16T16:13:18+00:00"
+      },
+      "categories": [
+        "ai-cognition"
+      ],
+      "screening": {
+        "status": "retained",
+        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
+        "evidence": [
+          "Psychometric Comparability of LLM–Based Digital Twins.",
+          "Large language models (LLMs) are used as “digital twins” to replace human respondents, yet their psychometric comparability to humans is uncertain.",
+          "We propose a construct-validity framework spanning construct representation and the nomological net, benchmarking digital twins against human gold standards across models, tasks and testing how person-specific inputs shape performance."
+        ],
+        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
+        "rule_version": "2026-10-12.1",
+        "method": "title-and-abstract rules",
+        "human_reviewed": false,
+        "editorial_reviewed": false,
+        "editorial_reviewer": null
+      },
+      "aliases": [
+        {
+          "id": "psyarxiv:965yg",
+          "source": "psyarxiv",
+          "url": "https://osf.io/preprints/psyarxiv/965yg_v2/",
+          "published": "2025-12-23"
+        }
+      ],
+      "duplicate_count": 0,
+      "source_records": [
+        {
+          "source": "psyarxiv",
+          "id": "psyarxiv:965yg",
+          "doi": "10.31234/osf.io/965yg_v2",
+          "provenance": {
+            "metadata_url": "https://api.osf.io/v2/preprints/965yg_v2/",
+            "first_post_url": "https://api.osf.io/v2/preprints/965yg_v1/",
+            "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
+            "first_post_verified": true,
+            "first_post_method": "Public v1 date_published retrieved in the inclusive window",
+            "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
+            "latest_metadata_observed_at": "2026-12-16T16:13:18+00:00"
+          },
+          "metrics": {
+            "views": 327,
+            "downloads": 416,
+            "observed_at": "2026-12-16T16:13:27+00:00",
+            "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
+            "first_posted_at": "2025-12-23T15:10:09.025009Z",
+            "observed_from": "2026-12-16T16:13:24+00:00",
+            "source_urls": [
+              "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
+              "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+            ],
+            "scope": "all-versions",
+            "coverage_complete": true,
+            "versions": 2,
+            "components": [
+              {
+                "source_id": "965yg_v1",
+                "published": "2025-12-23",
+                "published_at": "2025-12-23T15:10:09.025009Z",
+                "views": 265,
+                "downloads": 160,
+                "observed_at": "2026-12-16T16:13:24+00:00",
+                "source_url": "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+              },
+              {
+                "source_id": "965yg_v2",
+                "published": "2026-06-26",
+                "published_at": "2026-06-26T17:20:49.958199Z",
+                "views": 62,
+                "downloads": 256,
+                "observed_at": "2026-12-16T16:13:27+00:00",
+                "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
+              }
+            ],
+            "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider"
+          }
+        }
+      ],
+      "age_days": 358.04395804387735
+    },
+    {
       "id": "arxiv:2512.20780",
       "source": "arxiv",
       "source_id": "2512.20780",
@@ -296397,1045 +296699,6 @@
         }
       ],
       "age_days": null
-    },
-    {
-      "id": "arxiv:2601.06058",
-      "source": "arxiv",
-      "source_id": "2601.06058",
-      "title": "Teacher training in inclusive digital skills in secondary education. Students with Autism Spectrum Disorders",
-      "abstract": "In contemporary society, marked by rapid technological evolution, education faces the challenge and the opportunity of incorporating new digital tools that transform learning, making it more inclusive, flexible, and meaningful. This book aligns with this commitment to educational innovation and equity, focusing on a group that requires specialized and sensitive attention: students with Autism Spectrum Disorder ASD. Far from approaching technology from a merely instrumental perspective, this work proposes a profoundly human approach, where emerging technologies such as augmented and virtual reality, immersive environments, augmentative communication systems, mobile applications, and artificial intelligence become allies in fostering autonomy, emotional self-regulation, the development of social skills, and the genuine inclusion of students with ASD in educational settings. This volume is part of the R-D project entitled Teacher Training in Inclusive Digital Competencies to Support Students with Autism Spectrum Disorders: CODITEA, funded by the Spanish Ministry of Science, Innovation and Universities-State Research Agency MICIU-AEI and the European Regional Development Fund ERDF-EU, under reference PID2022-138346OB-I00. The project aims, among other objectives, to raise awareness and train teachers, students, and families on the conscious, ethical, and effective use of technology to facilitate inclusive processes for students with ASD.",
-      "authors": [
-        "Jose-Maria Fernandez-Batanero",
-        "Pedro Roman-Gravan"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T14:37:17Z",
-      "doi": "10.22429/euc2025.022",
-      "url": "https://arxiv.org/abs/2601.06058",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CY"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-implications"
-      ],
-      "tags": [
-        "education",
-        "educational"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "Abstract explicitly connects AI to human learning, teaching, education, decision-making, or collaboration through a concrete task or consequence.",
-        "evidence": [
-          "Teacher training in inclusive digital skills in secondary education.",
-          "In contemporary society, marked by rapid technological evolution, education faces the challenge and the opportunity of incorporating new digital tools that transform learning, making it more inclusive, flexible, and meaningful.",
-          "This book aligns with this commitment to educational innovation and equity, focusing on a group that requires specialized and sensitive attention: students with Autism Spectrum Disorder ASD."
-        ],
-        "implication": "Potential relevance to how humans teach, learn from, or work with AI; not evidence that a human mechanism has been validated.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2601.06058",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2601.06058",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2601.06058",
-          "doi": "10.22429/euc2025.022",
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "psyarxiv:g5fd8",
-      "source": "psyarxiv",
-      "source_id": "g5fd8_v1",
-      "title": "SCAN: A Decision-Making Framework for Task Assignment with Generative AI",
-      "abstract": "We introduce SCAN-a human-centric decision-making framework to facilitate learners for an effective task assignment with Generative AI based on psychology theories such as Vygotsky’s Zone of Proximal Development and Metacognition. In SCAN, we systematize and formalize AI-human interaction by introducing a task identification approach with four \"sub-zones'': Substitute, Complement, Aid, and Non-negotiable. After describing the four sub-zones, we demonstrate how SCAN framework can be applied for knowledge workers in the workplace and students in the education to \"scan\" their use of Generative AI. We then discuss how such framework can be related to cognitive offloading, sycophancy, three decision making modes in human-AI interactions(automation, augmentation, and collaboration), as well as future of work such as upskilling and deskilling. We propose that SCAN offers a great starting point before discussing whether Generative AI complements or replaces our abilities when completing a task, with a general objective of sustaining lifelong learning, and a specific goal of reaching hybrid intelligence.",
-      "authors": [
-        "Fendi Tsim",
-        "Alina Gutoreva"
-      ],
-      "published": "2025-12-22",
-      "first_posted_at": "2025-12-22T14:52:23.237305Z",
-      "updated": "2026-01-22",
-      "version": 1,
-      "withdrawn": false,
-      "date_withdrawn": null,
-      "url": "https://osf.io/preprints/psyarxiv/g5fd8_v1/",
-      "doi": "10.31234/osf.io/g5fd8_v1",
-      "published_doi": null,
-      "tags": [
-        "psychology",
-        "Metacognition",
-        "education",
-        "lifelong learning"
-      ],
-      "metrics": {
-        "views": 788,
-        "downloads": 813,
-        "observed_at": "2026-12-16T16:13:28+00:00",
-        "source_url": "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-        "first_posted_at": "2025-12-22T14:52:23.237305Z",
-        "observed_from": "2026-12-16T16:13:28+00:00",
-        "source_urls": [
-          "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-        ],
-        "scope": "all-versions",
-        "coverage_complete": true,
-        "versions": 1,
-        "components": [
-          {
-            "source_id": "g5fd8_v1",
-            "published": "2025-12-22",
-            "published_at": "2025-12-22T14:52:23.237305Z",
-            "views": 788,
-            "downloads": 813,
-            "observed_at": "2026-12-16T16:13:28+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-          }
-        ],
-        "version_list_url": "https://api.osf.io/v2/preprints/g5fd8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-        "preprint_source": "psyarxiv",
-        "first_post_date": "2025-12-22",
-        "age_days": 359.05630512378474,
-        "age_basis": "first-post-timestamp",
-        "age_validation_error": null,
-        "exposure_fraction": 1.0,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": 788.0,
-        "downloads_age_adjusted": 813.0
-      },
-      "provenance": {
-        "metadata_url": "https://api.osf.io/v2/preprints/g5fd8_v1/",
-        "first_post_url": "https://api.osf.io/v2/preprints/g5fd8_v1/",
-        "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-        "first_post_verified": true,
-        "first_post_method": "Public v1 date_published retrieved in the inclusive window",
-        "version_list_url": "https://api.osf.io/v2/preprints/g5fd8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-        "latest_metadata_observed_at": "2026-12-16T16:13:22+00:00"
-      },
-      "categories": [
-        "ai-cognition",
-        "ai-implications"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method. Abstract explicitly connects AI to human learning, teaching, education, decision-making, or collaboration through a concrete task or consequence.",
-        "evidence": [
-          "SCAN: A Decision-Making Framework for Task Assignment with Generative AI.",
-          "We introduce SCAN-a human-centric decision-making framework to facilitate learners for an effective task assignment with Generative AI based on psychology theories such as Vygotsky’s Zone of Proximal Development and Metacognition.",
-          "In SCAN, we systematize and formalize AI-human interaction by introducing a task identification approach with four \"sub-zones'': Substitute, Complement, Aid, and Non-negotiable."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading. Potential relevance to how humans teach, learn from, or work with AI; not evidence that a human mechanism has been validated.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "psyarxiv:g5fd8",
-          "source": "psyarxiv",
-          "url": "https://osf.io/preprints/psyarxiv/g5fd8_v1/",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "psyarxiv",
-          "id": "psyarxiv:g5fd8",
-          "doi": "10.31234/osf.io/g5fd8_v1",
-          "provenance": {
-            "metadata_url": "https://api.osf.io/v2/preprints/g5fd8_v1/",
-            "first_post_url": "https://api.osf.io/v2/preprints/g5fd8_v1/",
-            "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-            "first_post_verified": true,
-            "first_post_method": "Public v1 date_published retrieved in the inclusive window",
-            "version_list_url": "https://api.osf.io/v2/preprints/g5fd8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-            "latest_metadata_observed_at": "2026-12-16T16:13:22+00:00"
-          },
-          "metrics": {
-            "views": 788,
-            "downloads": 813,
-            "observed_at": "2026-12-16T16:13:28+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-            "first_posted_at": "2025-12-22T14:52:23.237305Z",
-            "observed_from": "2026-12-16T16:13:28+00:00",
-            "source_urls": [
-              "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-            ],
-            "scope": "all-versions",
-            "coverage_complete": true,
-            "versions": 1,
-            "components": [
-              {
-                "source_id": "g5fd8_v1",
-                "published": "2025-12-22",
-                "published_at": "2025-12-22T14:52:23.237305Z",
-                "views": 788,
-                "downloads": 813,
-                "observed_at": "2026-12-16T16:13:28+00:00",
-                "source_url": "https://api.osf.io/v2/preprints/g5fd8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-              }
-            ],
-            "version_list_url": "https://api.osf.io/v2/preprints/g5fd8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider"
-          }
-        }
-      ],
-      "age_days": 359.05630512378474
-    },
-    {
-      "id": "arxiv:2512.19354",
-      "source": "arxiv",
-      "source_id": "2512.19354",
-      "title": "ReasonCD: A Multimodal Reasoning Large Model for Implicit Change-of-Interest Semantic Mining",
-      "abstract": "Remote sensing image change detection is one of the fundamental tasks in remote sensing intelligent interpretation. Its core objective is to identify changes within change regions of interest (CRoI). Current multimodal large models encode rich human semantic knowledge, which is utilized for guidance in tasks such as remote sensing change detection. However, existing methods that use semantic guidance for detecting users' CRoI overly rely on explicit textual descriptions of CRoI, leading to the problem of near-complete performance failure when presented with implicit CRoI textual descriptions. This paper proposes a multimodal reasoning change detection model named ReasonCD, capable of mining users' implicit task intent. The model leverages the powerful reasoning capabilities of pre-trained large language models to mine users' implicit task intents and subsequently obtains different change detection results based on these intents. Experiments on public datasets demonstrate that the model achieves excellent change detection performance, with an F1 score of 92.1\\% on the BCDD dataset. Furthermore, to validate its superior reasoning functionality, this paper annotates a subset of reasoning data based on the SECOND dataset. Experimental results show that the model not only excels at basic reasoning-based change detection tasks but can also explain the reasoning process to aid human decision-making.",
-      "authors": [
-        "Zhenyang Huang",
-        "Xiao Yu",
-        "Yi Zhang",
-        "Decheng Wang",
-        "Hang Ruan"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T12:54:26Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2512.19354",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CV"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-cognition",
-        "ai-implications"
-      ],
-      "tags": [
-        "human decision-making"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method. Abstract explicitly connects AI to human learning, teaching, education, decision-making, or collaboration through a concrete task or consequence.",
-        "evidence": [
-          "However, existing methods that use semantic guidance for detecting users' CRoI overly rely on explicit textual descriptions of CRoI, leading to the problem of near-complete performance failure when presented with implicit CRoI textual descriptions.",
-          "This paper proposes a multimodal reasoning change detection model named ReasonCD, capable of mining users' implicit task intent.",
-          "Experiments on public datasets demonstrate that the model achieves excellent change detection performance, with an F1 score of 92.1\\% on the BCDD dataset."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading. Potential relevance to how humans teach, learn from, or work with AI; not evidence that a human mechanism has been validated.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2512.19354",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2512.19354",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2512.19354",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "arxiv:2601.14264",
-      "source": "arxiv",
-      "source_id": "2601.14264",
-      "title": "Psychometric Comparability of LLM-Based Digital Twins",
-      "abstract": "Large language models (LLMs) act as digital twins for human respondents, yet their psychometric comparability remains uncertain. We propose a construct validity framework spanning construct representation and the nomothetic span, benchmarking models against human gold standards. Across studies, digital twins achieved high aggregate-level accuracy and profile correlations, but showed attenuated item-level correlations. In word association tests, LLM networks exhibited humanlike small-world structure and theory-consistent communities, yet diverged lexically and in local structure. In decision-making and contextualized tasks, they under-reproduced heuristic biases, demonstrating normative rationality, compressed variance, and limited temporal sensitivity. Feature-rich and trait relevant conditioning improved Big Five personality prediction and nomothetic-span alignment, but network invariance remained limited, with partial configural solutions and persistent loading differences. In cross-language free-text tasks in English and Chinese, feature-rich digital twins better approximated construct-level narrative content, but linguistic and idiographic differences persisted. These findings clarify that digital twins are most useful within validated boundaries, where the construct, task and level of inference align with evidence from human data.",
-      "authors": [
-        "Yufei Zhang",
-        "Zhihao Ma"
-      ],
-      "published": "2025-12-22",
-      "updated": "2026-06-26T15:04:48Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2601.14264",
-      "version": 2,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CY",
-        "cs.AI",
-        "cs.CL",
-        "cs.HC"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": 327,
-        "downloads": 416,
-        "observed_at": "2026-12-16T16:13:27+00:00",
-        "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-        "first_posted_at": "2025-12-23T15:10:09.025009Z",
-        "observed_from": "2026-12-16T16:13:24+00:00",
-        "source_urls": [
-          "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-          "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-        ],
-        "scope": "all-versions",
-        "coverage_complete": true,
-        "versions": 2,
-        "components": [
-          {
-            "source_id": "965yg_v1",
-            "published": "2025-12-23",
-            "published_at": "2025-12-23T15:10:09.025009Z",
-            "views": 265,
-            "downloads": 160,
-            "observed_at": "2026-12-16T16:13:24+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-          },
-          {
-            "source_id": "965yg_v2",
-            "published": "2026-06-26",
-            "published_at": "2026-06-26T17:20:49.958199Z",
-            "views": 62,
-            "downloads": 256,
-            "observed_at": "2026-12-16T16:13:27+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-          }
-        ],
-        "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-        "preprint_source": "psyarxiv",
-        "first_post_date": "2025-12-23",
-        "age_days": 358.04395804387735,
-        "age_basis": "first-post-timestamp",
-        "age_validation_error": null,
-        "exposure_fraction": 1.0,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": 327.0,
-        "downloads_age_adjusted": 416.0
-      },
-      "categories": [
-        "ai-cognition"
-      ],
-      "tags": [
-        "Psychometric",
-        "psychometric",
-        "human cognition"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
-        "evidence": [
-          "Psychometric Comparability of LLM-Based Digital Twins.",
-          "Large language models (LLMs) act as digital twins for human respondents, yet their psychometric comparability remains uncertain.",
-          "We propose a construct validity framework spanning construct representation and the nomothetic span, benchmarking models against human gold standards."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2601.14264",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2601.14264",
-          "published": "2025-12-22"
-        },
-        {
-          "id": "psyarxiv:965yg",
-          "source": "psyarxiv",
-          "url": "https://osf.io/preprints/psyarxiv/965yg_v2/",
-          "published": "2025-12-23"
-        }
-      ],
-      "duplicate_count": 1,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2601.14264",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        },
-        {
-          "source": "psyarxiv",
-          "id": "psyarxiv:965yg",
-          "doi": "10.31234/osf.io/965yg_v2",
-          "provenance": {
-            "metadata_url": "https://api.osf.io/v2/preprints/965yg_v2/",
-            "first_post_url": "https://api.osf.io/v2/preprints/965yg_v1/",
-            "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-            "first_post_verified": true,
-            "first_post_method": "Public v1 date_published retrieved in the inclusive window",
-            "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-            "latest_metadata_observed_at": "2026-12-16T16:13:18+00:00"
-          },
-          "metrics": {
-            "views": 327,
-            "downloads": 416,
-            "observed_at": "2026-12-16T16:13:27+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-            "first_posted_at": "2025-12-23T15:10:09.025009Z",
-            "observed_from": "2026-12-16T16:13:24+00:00",
-            "source_urls": [
-              "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-              "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-            ],
-            "scope": "all-versions",
-            "coverage_complete": true,
-            "versions": 2,
-            "components": [
-              {
-                "source_id": "965yg_v1",
-                "published": "2025-12-23",
-                "published_at": "2025-12-23T15:10:09.025009Z",
-                "views": 265,
-                "downloads": 160,
-                "observed_at": "2026-12-16T16:13:24+00:00",
-                "source_url": "https://api.osf.io/v2/preprints/965yg_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-              },
-              {
-                "source_id": "965yg_v2",
-                "published": "2026-06-26",
-                "published_at": "2026-06-26T17:20:49.958199Z",
-                "views": 62,
-                "downloads": 256,
-                "observed_at": "2026-12-16T16:13:27+00:00",
-                "source_url": "https://api.osf.io/v2/preprints/965yg_v2/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-              }
-            ],
-            "version_list_url": "https://api.osf.io/v2/preprints/965yg/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider"
-          }
-        }
-      ],
-      "age_days": 358.04395804387735
-    },
-    {
-      "id": "arxiv:2601.08848",
-      "source": "arxiv",
-      "source_id": "2601.08848",
-      "title": "PediaMind-R1: A Temperament-Aware Language Model for Personalized Early Childhood Care Reasoning via Cognitive Modeling and Preference Alignment",
-      "abstract": "This paper presents PediaMind-R1, a domain-specialized large language model designed to achieve active personalization in intelligent parenting scenarios. Unlike conventional systems that provide generic suggestions, PediaMind-R1 draws on insights from developmental psychology. It introduces temperament theory from the Thomas-Chess framework and builds a temperament knowledge graph for infants and toddlers (0-3 years). Our two-stage training pipeline first uses supervised fine-tuning to teach structured chain-of-thought reasoning, and then applies a GRPO-based alignment stage to reinforce logical consistency, domain expertise, and empathetic caregiving strategies. We further design an evaluation framework comprising temperament-sensitive multiple-choice tests and human assessments. The results demonstrate that PediaMind-R1 can accurately interpret early childhood temperament profiles and proactively engage in individualized reasoning. This work highlights the value of integrating vertical-domain modeling with psychological theory. It offers a novel approach to developing user-centered LLMs that advance the practice of active personalization in sensitive caregiving contexts.",
-      "authors": [
-        "Zihe Zhang",
-        "Can Zhang",
-        "Yanheng Xu",
-        "Xin Hu",
-        "Jichao Leng"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T13:30:48Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2601.08848",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-cognition"
-      ],
-      "tags": [
-        "Cognitive Modeling",
-        "psychology",
-        "psychological theory"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
-        "evidence": [
-          "PediaMind-R1: A Temperament-Aware Language Model for Personalized Early Childhood Care Reasoning via Cognitive Modeling and Preference Alignment.",
-          "Unlike conventional systems that provide generic suggestions, PediaMind-R1 draws on insights from developmental psychology.",
-          "It introduces temperament theory from the Thomas-Chess framework and builds a temperament knowledge graph for infants and toddlers (0-3 years)."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2601.08848",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2601.08848",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2601.08848",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "arxiv:2512.19933",
-      "source": "arxiv",
-      "source_id": "2512.19933",
-      "title": "PRISM: A Personality-Driven Multi-Agent Framework for Social Media Simulation",
-      "abstract": "Traditional agent-based models (ABMs) of opinion dynamics often fail to capture the psychological heterogeneity driving online polarization due to simplistic homogeneity assumptions. This limitation obscures the critical interplay between individual cognitive biases and information propagation, thereby hindering a mechanistic understanding of how ideological divides are amplified. To address this challenge, we introduce the Personality-Refracted Intelligent Simulation Model (PRISM), a hybrid framework coupling stochastic differential equations (SDE) for continuous emotional evolution with a personality-conditional partially observable Markov decision process (PC-POMDP) for discrete decision-making. In contrast to continuous trait approaches, PRISM assigns distinct Myers-Briggs Type Indicator (MBTI) based cognitive policies to multimodal large language model (MLLM) agents, initialized via data-driven priors from large-scale social media datasets. PRISM achieves superior personality consistency aligned with human ground truth, significantly outperforming standard homogeneous and Big Five benchmarks. This framework effectively replicates emergent phenomena such as rational suppression and affective resonance, offering a robust tool for analyzing complex social media ecosystems.",
-      "authors": [
-        "Zhixiang Lu",
-        "Xueyuan Deng",
-        "Yiran Liu",
-        "Yulong Li",
-        "Qiang Yan",
-        "Imran Razzak",
-        "Jionglong Su"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T23:31:49Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2512.19933",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CL"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-cognition"
-      ],
-      "tags": [
-        "cognitive biases"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
-        "evidence": [
-          "PRISM: A Personality-Driven Multi-Agent Framework for Social Media Simulation.",
-          "This limitation obscures the critical interplay between individual cognitive biases and information propagation, thereby hindering a mechanistic understanding of how ideological divides are amplified.",
-          "To address this challenge, we introduce the Personality-Refracted Intelligent Simulation Model (PRISM), a hybrid framework coupling stochastic differential equations (SDE) for continuous emotional evolution with a personality-conditional partially observable Markov decision process (PC-POMDP) for discrete decision-making."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2512.19933",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2512.19933",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2512.19933",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "arxiv:2512.19238",
-      "source": "arxiv",
-      "source_id": "2512.19238",
-      "title": "Identifying Features Associated with Bias Against 93 Stigmatized Groups in Language Models and Guardrail Model Safety Mitigation",
-      "abstract": "Large language models (LLMs) have been shown to exhibit social bias, however, bias towards non-protected stigmatized identities remain understudied. Furthermore, what social features of stigmas are associated with bias in LLM outputs is unknown. From psychology literature, it has been shown that stigmas contain six shared social features: aesthetics, concealability, course, disruptiveness, origin, and peril. In this study, we investigate if human and LLM ratings of the features of stigmas, along with prompt style and type of stigma, have effect on bias towards stigmatized groups in LLM outputs. We measure bias against 93 stigmatized groups across three widely used LLMs (Granite 3.0-8B, Llama-3.1-8B, Mistral-7B) using SocialStigmaQA, a benchmark that includes 37 social scenarios about stigmatized identities; for example deciding wether to recommend them for an internship. We find that stigmas rated by humans to be highly perilous (e.g., being a gang member or having HIV) have the most biased outputs from SocialStigmaQA prompts (60% of outputs from all models) while sociodemographic stigmas (e.g. Asian-American or old age) have the least amount of biased outputs (11%). We test if the amount of biased outputs could be decreased by using guardrail models, models meant to identify harmful input, using each LLM's respective guardrail model (Granite Guardian 3.0, Llama Guard 3.0, Mistral Moderation API). We find that bias decreases significantly by 10.4%, 1.4%, and 7.8%, respectively. However, we show that features with significant effect on bias remain unchanged post-mitigation and that guardrail models often fail to recognize the intent of bias in prompts. This work has implications for using LLMs in scenarios involving stigmatized groups and we suggest future work towards improving guardrail models for bias mitigation.",
-      "authors": [
-        "Anna-Maria Gueorguieva",
-        "Aylin Caliskan"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T10:20:20Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2512.19238",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-cognition"
-      ],
-      "tags": [
-        "psychology"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
-        "evidence": [
-          "From psychology literature, it has been shown that stigmas contain six shared social features: aesthetics, concealability, course, disruptiveness, origin, and peril.",
-          "We measure bias against 93 stigmatized groups across three widely used LLMs (Granite 3.0-8B, Llama-3.1-8B, Mistral-7B) using SocialStigmaQA, a benchmark that includes 37 social scenarios about stigmatized identities; for example deciding wether to recommend them for an internship.",
-          "We test if the amount of biased outputs could be decreased by using guardrail models, models meant to identify harmful input, using each LLM's respective guardrail model (Granite Guardian 3.0, Llama Guard 3.0, Mistral Moderation API)."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2512.19238",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2512.19238",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2512.19238",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "arxiv:2512.19228",
-      "source": "arxiv",
-      "source_id": "2512.19228",
-      "title": "Generation of Programmatic Rules for Document Forgery Detection Using Large Language Models",
-      "abstract": "Document forgery poses a growing threat to legal, economic, and governmental processes, requiring increasingly sophisticated verification mechanisms. One approach involves the use of plausibility checks, rule-based procedures that assess the correctness and internal consistency of data, to detect anomalies or signs of manipulation. Although these verification procedures are essential for ensuring data integrity, existing plausibility checks are manually implemented by software engineers, which is time-consuming. Recent advances in code generation with large language models (LLMs) offer new potential for automating and scaling the generation of these checks. However, adapting LLMs to the specific requirements of an unknown domain remains a significant challenge. This work investigates the extent to which LLMs, adapted on domain-specific code and data through different fine-tuning strategies, can generate rule-based plausibility checks for forgery detection on constrained hardware resources. We fine-tune open-source LLMs, Llama 3.1 8B and OpenCoder 8B, on structured datasets derived from real-world application scenarios and evaluate the generated plausibility checks on previously unseen forgery patterns. The results demonstrate that the models are capable of generating executable and effective verification procedures. This also highlights the potential of LLMs as scalable tools to support human decision-making in security-sensitive contexts where comprehensibility is required.",
-      "authors": [
-        "Valentin Schmidberger",
-        "Manuel Eberhardinger",
-        "Setareh Maghsudi",
-        "Johannes Maucher"
-      ],
-      "published": "2025-12-22",
-      "updated": "2025-12-22T10:08:25Z",
-      "doi": null,
-      "url": "https://arxiv.org/abs/2512.19228",
-      "version": 1,
-      "withdrawn": false,
-      "source_categories": [
-        "cs.AI"
-      ],
-      "provenance": {
-        "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-        "fetched_at": "2026-12-17T14:54:30Z",
-        "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-        "first_post_verified": true
-      },
-      "metrics": {
-        "views": null,
-        "downloads": null,
-        "observed_at": null,
-        "source_url": null,
-        "age_days": null,
-        "age_basis": "first-post-date-midnight-UTC",
-        "age_validation_error": "missing-observation-time",
-        "exposure_fraction": null,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": null,
-        "downloads_age_adjusted": null
-      },
-      "categories": [
-        "ai-cognition",
-        "ai-implications"
-      ],
-      "tags": [
-        "human decision-making"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method. Abstract explicitly connects AI to human learning, teaching, education, decision-making, or collaboration through a concrete task or consequence.",
-        "evidence": [
-          "We fine-tune open-source LLMs, Llama 3.1 8B and OpenCoder 8B, on structured datasets derived from real-world application scenarios and evaluate the generated plausibility checks on previously unseen forgery patterns.",
-          "This also highlights the potential of LLMs as scalable tools to support human decision-making in security-sensitive contexts where comprehensibility is required."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading. Potential relevance to how humans teach, learn from, or work with AI; not evidence that a human mechanism has been validated.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2512.19228",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2512.19228",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 0,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2512.19228",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        }
-      ],
-      "age_days": null
-    },
-    {
-      "id": "arxiv:2512.19466",
-      "source": "psyarxiv",
-      "source_id": "c5gh8_v1",
-      "title": "Epistemological Fault Lines Between Human and Artificial Intelligence",
-      "abstract": "Large language models (LLMs) are widely described as artificial intelligence, yet their epistemic profile diverges sharply from human cognition. Here we show that the apparent alignment between human and machine outputs conceals a deeper structural mismatch in how judgments are produced. Tracing the historical shift from symbolic AI and information filtering systems to large-scale generative transformers, we argue that LLMs are not epistemic agents but stochastic pattern-completion systems, formally describable as walks on high-dimensional graphs of linguistic transitions rather than as systems that form beliefs or models of the world. By systematically mapping human and artificial epistemic pipelines, we identify seven epistemic fault lines, divergences in grounding, parsing, experience, motivation, causal reasoning, metacognition, and value. We call the resulting condition Epistemia: a structural situation in which linguistic plausibility substitutes for epistemic evaluation, producing the feeling of knowing without the labor of judgment. We conclude by outlining consequences for evaluation, governance, and epistemic literacy in societies increasingly organized around generative AI.",
-      "authors": [
-        "Walter Quattrociocchi",
-        "Valerio Capraro",
-        "Matjaz Perc"
-      ],
-      "published": "2025-12-22",
-      "first_posted_at": "2025-12-22T15:28:01.733195Z",
-      "updated": "2025-12-25",
-      "version": 1,
-      "withdrawn": false,
-      "date_withdrawn": null,
-      "url": "https://osf.io/preprints/psyarxiv/c5gh8_v1/",
-      "doi": "10.31234/osf.io/c5gh8_v1",
-      "published_doi": null,
-      "tags": [
-        "human cognition",
-        "metacognition"
-      ],
-      "metrics": {
-        "views": 30268,
-        "downloads": 8763,
-        "observed_at": "2026-12-16T16:13:32+00:00",
-        "source_url": "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-        "first_posted_at": "2025-12-22T15:28:01.733195Z",
-        "observed_from": "2026-12-16T16:13:32+00:00",
-        "source_urls": [
-          "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-        ],
-        "scope": "all-versions",
-        "coverage_complete": true,
-        "versions": 1,
-        "components": [
-          {
-            "source_id": "c5gh8_v1",
-            "published": "2025-12-22",
-            "published_at": "2025-12-22T15:28:01.733195Z",
-            "views": 30268,
-            "downloads": 8763,
-            "observed_at": "2026-12-16T16:13:32+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-          }
-        ],
-        "version_list_url": "https://api.osf.io/v2/preprints/c5gh8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-        "preprint_source": "psyarxiv",
-        "first_post_date": "2025-12-22",
-        "age_days": 359.03160031024305,
-        "age_basis": "first-post-timestamp",
-        "age_validation_error": null,
-        "exposure_fraction": 1.0,
-        "exposure_tau_days": 7.0,
-        "views_age_adjusted": 30268.0,
-        "downloads_age_adjusted": 8763.0
-      },
-      "provenance": {
-        "metadata_url": "https://api.osf.io/v2/preprints/c5gh8_v1/",
-        "first_post_url": "https://api.osf.io/v2/preprints/c5gh8_v1/",
-        "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-        "first_post_verified": true,
-        "first_post_method": "Public v1 date_published retrieved in the inclusive window",
-        "version_list_url": "https://api.osf.io/v2/preprints/c5gh8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-        "latest_metadata_observed_at": "2026-12-16T16:13:26+00:00"
-      },
-      "categories": [
-        "ai-cognition"
-      ],
-      "screening": {
-        "status": "retained",
-        "reason": "AI is connected to cognitive/psychological questions and an explicit task, experiment, benchmark, or method.",
-        "evidence": [
-          "Large language models (LLMs) are widely described as artificial intelligence, yet their epistemic profile diverges sharply from human cognition.",
-          "By systematically mapping human and artificial epistemic pipelines, we identify seven epistemic fault lines, divergences in grounding, parsing, experience, motivation, causal reasoning, metacognition, and value.",
-          "We call the resulting condition Epistemia: a structural situation in which linguistic plausibility substitutes for epistemic evaluation, producing the feeling of knowing without the labor of judgment."
-        ],
-        "implication": "May contribute a task, paradigm, or method for studying cognition with AI; novelty and validity still require reading.",
-        "rule_version": "2026-10-12.1",
-        "method": "title-and-abstract rules",
-        "human_reviewed": false,
-        "editorial_reviewed": false,
-        "editorial_reviewer": null
-      },
-      "aliases": [
-        {
-          "id": "arxiv:2512.19466",
-          "source": "arxiv",
-          "url": "https://arxiv.org/abs/2512.19466",
-          "published": "2025-12-22"
-        },
-        {
-          "id": "psyarxiv:c5gh8",
-          "source": "psyarxiv",
-          "url": "https://osf.io/preprints/psyarxiv/c5gh8_v1/",
-          "published": "2025-12-22"
-        }
-      ],
-      "duplicate_count": 1,
-      "source_records": [
-        {
-          "source": "arxiv",
-          "id": "arxiv:2512.19466",
-          "doi": null,
-          "provenance": {
-            "metadata_url": "https://export.arxiv.org/api/query?search_query=%28all%3Areinforcement+OR+all%3Acognitive+OR+all%3Apsychology+OR+all%3Ahuman+OR+all%3Aanimal+OR+all%3Abrain+OR+all%3Amice+OR+all%3Arodent+OR+all%3Amonkey%29+AND+submittedDate%3A%5B202512220000+TO+202512312359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=ascending",
-            "fetched_at": "2026-12-17T14:54:30Z",
-            "sha256": "95dec2e9204f4c50ef246845d83111103e606fa72ee89e8f28a8c19eb0dc83fd",
-            "first_post_verified": true
-          },
-          "metrics": {
-            "views": null,
-            "downloads": null,
-            "observed_at": null,
-            "source_url": null
-          }
-        },
-        {
-          "source": "psyarxiv",
-          "id": "psyarxiv:c5gh8",
-          "doi": "10.31234/osf.io/c5gh8_v1",
-          "provenance": {
-            "metadata_url": "https://api.osf.io/v2/preprints/c5gh8_v1/",
-            "first_post_url": "https://api.osf.io/v2/preprints/c5gh8_v1/",
-            "provider_query": "https://api.osf.io/v2/preprints/?filter%5Bprovider%5D=psyarxiv&filter%5Bdate_published%5D%5Bgte%5D=2025-12-12&filter%5Bdate_published%5D%5Blt%5D=2026-01-12&page%5Bsize%5D=100&sort=-date_created&fields%5Busers%5D=full_name&fields%5Bcontributors%5D=index%2Cbibliographic%2Cunregistered_contributor%2Cusers&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider&version=2.20",
-            "first_post_verified": true,
-            "first_post_method": "Public v1 date_published retrieved in the inclusive window",
-            "version_list_url": "https://api.osf.io/v2/preprints/c5gh8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider",
-            "latest_metadata_observed_at": "2026-12-16T16:13:26+00:00"
-          },
-          "metrics": {
-            "views": 30268,
-            "downloads": 8763,
-            "observed_at": "2026-12-16T16:13:32+00:00",
-            "source_url": "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion",
-            "first_posted_at": "2025-12-22T15:28:01.733195Z",
-            "observed_from": "2026-12-16T16:13:32+00:00",
-            "source_urls": [
-              "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-            ],
-            "scope": "all-versions",
-            "coverage_complete": true,
-            "versions": 1,
-            "components": [
-              {
-                "source_id": "c5gh8_v1",
-                "published": "2025-12-22",
-                "published_at": "2025-12-22T15:28:01.733195Z",
-                "views": 30268,
-                "downloads": 8763,
-                "observed_at": "2026-12-16T16:13:32+00:00",
-                "source_url": "https://api.osf.io/v2/preprints/c5gh8_v1/?version=2.20&metrics%5Bviews%5D=total&metrics%5Bdownloads%5D=total&fields%5Bpreprints%5D=title%2Cdate_published%2Cversion"
-              }
-            ],
-            "version_list_url": "https://api.osf.io/v2/preprints/c5gh8/versions/?version=2.20&page%5Bsize%5D=100&fields%5Bpreprints%5D=title%2Cdescription%2Cdate_published%2Cdate_modified%2Cdate_created%2Cversion%2Cis_latest_version%2Cdate_withdrawn%2Cdoi%2Ctags%2Cbibliographic_contributors%2Cprovider"
-          }
-        }
-      ],
-      "age_days": 359.03160031024305
     }
   ],
   "screening": {
@@ -297443,10 +296706,10 @@
     "method": "Conservative, reproducible title/abstract triage with optional persistent editorial overrides.",
     "human_reviewed": false,
     "audit_counts": {
-      "rejected": 73590,
-      "candidate": 3443,
-      "retained": 2875,
-      "outside-window": 1830
+      "rejected": 73421,
+      "candidate": 3439,
+      "retained": 2865,
+      "outside-window": 2056
     },
     "limitations": "Automatic selection can miss relevant studies and include keyword matches; scientific novelty, validity, and speaker suitability require reading the paper."
   },
@@ -297454,8 +296717,8 @@
     "requested_default": "exponential-adjusted-views",
     "default": "exponential-adjusted-views",
     "fallback": "newest",
-    "measured_papers": 291,
-    "missing_metrics": 2576,
+    "measured_papers": 289,
+    "missing_metrics": 2570,
     "model": "exponential-saturation",
     "exposure_tau_days": 7.0,
     "minimum_age_days": 1,
