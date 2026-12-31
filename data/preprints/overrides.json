@@ -613,5 +613,50 @@
     "reason": "Offline RL serving-cost control for RAG; classroom logs and educational benchmark judges do not establish a human learning, teaching, or cognitive research result.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-22"
+  },
+  "arxiv:2612.41519": {
+    "action": "exclude",
+    "reason": "Robot RL demonstration transfer; human cross-goal learning is inspiration only, with no biological learning model or human/cognitive study.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2612.36388": {
+    "action": "exclude",
+    "reason": "Human grasp references supervise robot manipulation rewards; biological skill learning is an analogy, and evaluation concerns robot tool-use performance.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2612.44086": {
+    "action": "exclude",
+    "reason": "Schema-aware multi-table inference and execution accuracy, without a specific cognitive task/model or human learning implication.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2612.36782": {
+    "action": "exclude",
+    "reason": "Counterfactual memory for code-evolving game agents; human reflection motivates an engineering method, without human data, cognitive model tests, or a specific human-learning contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2612.48083": {
+    "action": "exclude",
+    "reason": "Brain-inspired short/long memory banks improve machine continual-learning accuracy and throughput; no human/animal learning model evaluation or specific human-learning finding.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2612.38771": {
+    "action": "exclude",
+    "reason": "Faster robot navigation preserving a human-inspired state formulation; evaluates robot success and latency, not human cognitive processes or learning.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2608.16033": {
+    "action": "include",
+    "categories": [
+      "ai-cognition"
+    ],
+    "reason": "The verified second-version abstract operationalizes resource rationality through shared-budget reasoning contests, a held-out oracle and allocation/context decomposition. Retain as a cognitive evaluation paradigm despite removal of broad retrieval keywords; benchmark performance does not establish human mechanism validity. Latest metadata verified by exact arXiv ID query after omission from keyword results.",
+    "reviewer": "codex",
+    "reviewed_at": "2026-12-31"
   }
 }
