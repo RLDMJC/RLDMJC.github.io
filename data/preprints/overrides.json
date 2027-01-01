@@ -658,5 +658,29 @@
     "reason": "The verified second-version abstract operationalizes resource rationality through shared-budget reasoning contests, a held-out oracle and allocation/context decomposition. Retain as a cognitive evaluation paradigm despite removal of broad retrieval keywords; benchmark performance does not establish human mechanism validity. Latest metadata verified by exact arXiv ID query after omission from keyword results.",
     "reviewer": "codex",
     "reviewed_at": "2026-12-31"
+  },
+  "arxiv:2610.07483": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Exact-ID refreshed metadata after keyword-query omission: direct human-participant evaluation of AI dialogue learning or value-of-information clarification and human collaboration. Retain under specific human learning/collaboration scope; reported effects do not prove broader learning benefits.",
+    "reviewer": "codex",
+    "reviewed_at": "2027-01-01"
+  },
+  "arxiv:2610.04719": {
+    "action": "include",
+    "categories": [
+      "ai-implications"
+    ],
+    "reason": "Exact-ID refreshed metadata after keyword-query omission: direct human-participant evaluation of AI dialogue learning or value-of-information clarification and human collaboration. Retain under specific human learning/collaboration scope; reported effects do not prove broader learning benefits.",
+    "reviewer": "codex",
+    "reviewed_at": "2027-01-01"
+  },
+  "arxiv:2612.23044": {
+    "action": "exclude",
+    "reason": "Healthcare education is application motivation; evaluation measures generated scene objects, latency and story beats without learner outcomes or a cognitive measurement contribution.",
+    "reviewer": "codex",
+    "reviewed_at": "2027-01-01"
   }
 }
